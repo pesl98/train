@@ -14,3 +14,5 @@ learn/content/year1/p[0-9]*.ipynb
 learn/content/year1/*-results.json
 learn/tools/.wheels/
 .cache/
+
+learn/content/finance/

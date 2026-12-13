@@ -80,4 +80,20 @@ const CURRICULUM = [
       { id: 'ml5', title: 'Unsupervised learning', weeks: 'after Unit 8', topics: 'Clustering with k-means, distances, the elbow method; a first look at principal components (eigenvectors at work).', labs: [LAB.ml] },
     ],
   },
+  {
+    id: 'finance', title: 'Track — Quantitative Finance',
+    desc: 'Ten weekly notebooks with interactive Python experiments. Start with algebra and percentages. Review logarithms before week 4 and derivatives before week 6. All prices are synthetic. Finish a week with 80% correct on the first attempt or correct every missed problem on retry.',
+    units: [
+      { id: 'qf01', title: "Returns and distributions", weeks: 'week 1', topics: "How can an average return of zero leave you poorer?", notebooks: [{ id: 'qf01', title: 'Finance 1 — Returns and distributions', path: 'finance/qf01.ipynb' }] },
+      { id: 'qf02', title: "Random walks", weeks: 'week 2', topics: "Does four times as much time mean four times as much uncertainty?", notebooks: [{ id: 'qf02', title: 'Finance 2 — Random walks', path: 'finance/qf02.ipynb' }] },
+      { id: 'qf03', title: "Expected value and option payoffs", weeks: 'week 3', topics: "Can you win nine times out of ten and still lose money?", notebooks: [{ id: 'qf03', title: 'Finance 3 — Expected value and option payoffs', path: 'finance/qf03.ipynb' }] },
+      { id: 'qf04', title: "Brownian motion and simulation", weeks: 'week 4', topics: "Why does a model with zero expected price growth need a negative log drift?", notebooks: [{ id: 'qf04', title: 'Finance 4 — Brownian motion and simulation', path: 'finance/qf04.ipynb' }] },
+      { id: 'qf05', title: "Replication and Black–Scholes", weeks: 'week 5', topics: "Why can two people disagree on expected growth yet calculate the same call price?", notebooks: [{ id: 'qf05', title: 'Finance 5 — Replication and Black–Scholes', path: 'finance/qf05.ipynb' }] },
+      { id: 'qf06', title: "The Greeks", weeks: 'week 6', topics: "Why can a short option lose money even as time passes?", notebooks: [{ id: 'qf06', title: 'Finance 6 — The Greeks', path: 'finance/qf06.ipynb' }] },
+      { id: 'qf07', title: "Implied volatility", weeks: 'week 7', topics: "How do you recover an invisible model input from a quoted price?", notebooks: [{ id: 'qf07', title: 'Finance 7 — Implied volatility', path: 'finance/qf07.ipynb' }] },
+      { id: 'qf08', title: "Portfolio risk", weeks: 'week 8', topics: "When do two holdings behave like one concentrated exposure?", notebooks: [{ id: 'qf08', title: 'Finance 8 — Portfolio risk', path: 'finance/qf08.ipynb' }] },
+      { id: 'qf09', title: "Covered calls and cash-secured puts", weeks: 'week 9', topics: "What risk do two apparently different income strategies share?", notebooks: [{ id: 'qf09', title: 'Finance 9 — Covered calls and cash-secured puts', path: 'finance/qf09.ipynb' }] },
+      { id: 'qf10', title: "Drawdowns and capital stress", weeks: 'week 10', topics: "Can a fully funded position still breach a loss budget?", notebooks: [{ id: 'qf10', title: 'Finance 10 — Drawdowns and capital stress', path: 'finance/qf10.ipynb' }] },
+    ],
+  },
 ];

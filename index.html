@@ -96,6 +96,10 @@ details summary{cursor:pointer;color:var(--accent2)}
   <h1>Personal University</h1>
   <p class="sub">Engineering &amp; science from first principles — about 20 hours a week, theory, simulators and experiments together.</p>
 
+  <div class="row" style="margin-bottom:18px">
+    <a class="btn" href="#finance">Quantitative Finance · 10 weeks ↓</a>
+    <a class="btn sm" id="financeNext" target="_blank" href="learn/notebooks/notebooks/index.html?path=finance/qf01.ipynb">Start Finance ↗</a>
+  </div>
   <div class="hero">
     <div class="panel start">
       <h3 id="nextT">Continue: Unit 1 · Week 1</h3>
@@ -237,8 +241,21 @@ details summary{cursor:pointer;color:var(--accent2)}
       RES = out;
     } catch (e) { }
   }
+  function completed(n) {
+    const score = RES[n.id]?.sum;
+    if (!score || score.tried < score.n) return false;
+    return score.got >= .8 * score.n ||
+      (n.id.startsWith('qf') && score.got + score.later >= score.n);
+  }
   function pickNext() {
-    NEXT = ALLNB.find(n => { const sm = RES[n.id] && RES[n.id].sum; return !(sm && sm.tried >= sm.n && sm.got >= .8 * sm.n); }) || null;
+    const finance = ALLNB.filter(n => n.id.startsWith('qf'));
+    if (finance.length) {
+      const next = finance.find(n => !completed(n));
+      const link = $('#financeNext');
+      link.textContent = next ? (RES[next.id] ? 'Resume' : 'Open') + ' Finance week ' + (finance.indexOf(next) + 1) + ' ↗' : 'Review Finance ↗';
+      link.href = NB + (next || finance[0]).path;
+    }
+    NEXT = ALLNB.find(n => !completed(n)) || null;
     if (NEXT) { $('#nextT').textContent = (RES[NEXT.id] ? 'Continue: ' : 'Next: ') + NEXT.title; $('#startBtn').href = NB + NEXT.path; }
     else if (ALLNB.length) { $('#nextT').textContent = 'All available notebooks are done'; }
     let g = 0, n = 0, k = 0; ALLNB.forEach(x => { const sm = RES[x.id] && RES[x.id].sum; if (sm) { g += sm.got; n += sm.n; k++; } });
@@ -248,13 +265,13 @@ details summary{cursor:pointer;color:var(--accent2)}
     pickNext();
     let total = 0, done = 0, html = '';
     for (const t of CURRICULUM) {
-      html += `<div class="term"><h3>${t.title}</h3><p>${t.desc}</p><div class="units">`;
+      html += `<div class="term" ${t.id ? 'id="' + t.id + '"' : ''}><h3>${t.title}</h3><p>${t.desc}</p><div class="units">`;
       for (const u of t.units) {
         const p = prog[u.id] || {}, has = !!(u.notebook || u.notebooks);
         const dels = u.deliverables || ['nb', 'pr', 'ex'];
         html += `<div class="unit ${has ? 'avail' : ''}"><div class="top"><h4>${u.title}</h4><span class="wk">${u.weeks}</span></div>`;
         html += `<div class="topics">${u.topics}</div>`;
-        if (u.notebooks) html += `<div class="nbs">${u.notebooks.map(n => { const r = RES[n.id], sm = r && r.sum, pc = sm && sm.n ? (sm.got + sm.later) / sm.n : 0, dn = sm && sm.tried >= sm.n && sm.got >= .8 * sm.n;
+        if (u.notebooks) html += `<div class="nbs">${u.notebooks.map(n => { const r = RES[n.id], sm = r && r.sum, pc = sm && sm.n ? (sm.got + sm.later) / sm.n : 0, dn = completed(n);
           return `<a class="nb ${dn ? 'done' : ''} ${NEXT && NEXT.id === n.id ? 'cur' : ''}" href="${NB}${n.path}" target="_blank" title="${sm ? `first time ${sm.got}/${sm.n}, on retry ${sm.later}, check-yourself ${sm.q}/${sm.nq}` : 'not started'}"><span>${n.title} ↗</span><div class="bar"><i style="width:${pc * 100}%"></i></div><span class="sc">${sm ? `${sm.got}/${sm.n}${dn ? ' ✓' : ''}` : 'new'}</span></a>`; }).join('')}</div>`;
         html += `<div class="links">${u.notebook ? `<a href="${NB}${u.notebook}" target="_blank">Open notebook ↗</a>` : (u.notebooks ? '' : '<span class="chip">notebook planned</span>')}${(u.labs || []).map(l => `<a href="${l[1]}" target="_blank">${l[0]} ↗</a>`).join('')}</div>`;
         html += `<div class="deliv">${DEL.filter(d => dels.includes(d[0])).map(d => { total++; const on = !!p[d[0]]; if (on) done++; return `<label class="${on ? 'done' : ''}"><input type="checkbox" data-u="${u.id}" data-d="${d[0]}" ${on ? 'checked' : ''}>${d[1]}</label>`; }).join('')}</div></div>`;

@@ -62,3 +62,15 @@ The deployed site shows a password screen (`shared/gate.js`) before any page. It
 - The committed `gate.js` is switched off (empty hash). The deploy workflow runs `learn/tools/make_gate.py`, which writes a salted PBKDF2 hash of the repository secret `SITE_PASSWORD` into the deployed copy and adds the script to every notebook page. The password itself is never in the repo or the site.
 - Set or change the password: GitHub → Settings → Secrets and variables → Actions → `SITE_PASSWORD`, then re-run the *Deploy to GitHub Pages* workflow. Everyone is asked again.
 - Without the secret the workflow warns and deploys ungated. The hub has a **Lock** button to forget the password in the current browser.
+
+## Quantitative Finance
+
+Open [the finance track](https://pesl98.github.io/train/#finance) or use the separate Finance button on the hub.
+Ten self-contained notebooks cover returns, random walks, expected value, geometric Brownian motion,
+European option pricing, Greeks, implied volatility, portfolio risk, synthetic strategy replay and capital stress.
+The scenarios are educational. They use no customer data, live feeds or historical performance claims.
+
+Edit `learn/tools/units/finance.py` and keep IDs qf01–qf10 aligned with `learn/curriculum.js`.
+Run `python learn/tools/test_notebooks.py qf01 qf02 qf03 qf04 qf05 qf06 qf07 qf08 qf09 qf10`.
+The regular build generates `learn/content/finance/`. Finance progress keeps first-attempt scores and
+also accepts full correction on retries. The existing engineering track keeps its original scoring rule.
