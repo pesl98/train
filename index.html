@@ -97,6 +97,10 @@ details summary{cursor:pointer;color:var(--accent2)}
   <p class="sub">Engineering &amp; science from first principles — about 20 hours a week, theory, simulators and experiments together.</p>
 
   <div class="row" style="margin-bottom:18px">
+    <a class="btn" href="#life">Life Sciences · 34 weeks ↓</a>
+    <a class="btn sm" id="lifeNext" target="_blank" href="learn/notebooks/notebooks/index.html?path=life/ls01.ipynb">Start Life Sciences ↗</a>
+  </div>
+  <div class="row" style="margin-bottom:18px">
     <a class="btn" href="#finance">Quantitative Finance · 10 weeks ↓</a>
     <a class="btn sm" id="financeNext" target="_blank" href="learn/notebooks/notebooks/index.html?path=finance/qf01.ipynb">Start Finance ↗</a>
   </div>
@@ -245,15 +249,16 @@ details summary{cursor:pointer;color:var(--accent2)}
     const score = RES[n.id]?.sum;
     if (!score || score.tried < score.n) return false;
     return score.got >= .8 * score.n ||
-      (n.id.startsWith('qf') && score.got + score.later >= score.n);
+      (/^(qf|ls)/.test(n.id) && score.got + score.later >= score.n);
   }
   function pickNext() {
-    const finance = ALLNB.filter(n => n.id.startsWith('qf'));
-    if (finance.length) {
-      const next = finance.find(n => !completed(n));
-      const link = $('#financeNext');
-      link.textContent = next ? (RES[next.id] ? 'Resume' : 'Open') + ' Finance week ' + (finance.indexOf(next) + 1) + ' ↗' : 'Review Finance ↗';
-      link.href = NB + (next || finance[0]).path;
+    for (const [prefix, button, name] of [['ls', '#lifeNext', 'Life Sciences'], ['qf', '#financeNext', 'Finance']]) {
+      const track = ALLNB.filter(n => n.id.startsWith(prefix));
+      if (!track.length) continue;
+      const next = track.find(n => !completed(n));
+      const link = $(button);
+      link.textContent = next ? (RES[next.id] ? 'Resume' : 'Open') + ' ' + name + ' week ' + (track.indexOf(next) + 1) + ' ↗' : 'Review ' + name + ' ↗';
+      link.href = NB + (next || track[0]).path;
     }
     NEXT = ALLNB.find(n => !completed(n)) || null;
     if (NEXT) { $('#nextT').textContent = (RES[NEXT.id] ? 'Continue: ' : 'Next: ') + NEXT.title; $('#startBtn').href = NB + NEXT.path; }

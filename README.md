@@ -74,3 +74,17 @@ Edit `learn/tools/units/finance.py` and keep IDs qf01–qf10 aligned with `learn
 Run `python learn/tools/test_notebooks.py qf01 qf02 qf03 qf04 qf05 qf06 qf07 qf08 qf09 qf10`.
 The regular build generates `learn/content/finance/`. Finance progress keeps first-attempt scores and
 also accepts full correction on retries. The existing engineering track keeps its original scoring rule.
+
+## Life Sciences
+
+[Open the course map](https://pesl98.github.io/train/#life). Weeks 1–6 introduce chemistry,
+7–22 cover biology, and 23–34 explore human physiology and neuroscience.
+The short lessons assume no previous biology. Use the linked OpenStax chapters for deeper study.
+The models are illustrative and cannot support personal medical decisions.
+
+Edit the eight lines in each block of `learn/tools/units/life.txt` in order. They contain title and
+chapter, opening question, explanation, concept sequence, quick check, graph specification,
+numerical exercise and transfer question. Graph expressions are trusted Python source.
+`life.py` adds retrieval exercises after one, four and twelve weeks. The generator refreshes the
+marked section of `learn/curriculum.js`. Keep lesson IDs stable for saved scores.
+Run `python learn/tools/build_notebooks.py` and test a lesson with `python learn/tools/test_notebooks.py ls01`.

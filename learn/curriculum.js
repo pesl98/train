@@ -97,3 +97,471 @@ const CURRICULUM = [
     ],
   },
 ];
+
+// Generated Life Sciences section
+CURRICULUM.push(...[
+  {
+    "id": "life",
+    "title": "Chemistry from first principles",
+    "desc": "Life Sciences · Weeks 1–6",
+    "units": [
+      {
+        "id": "ls01",
+        "title": "Atoms and charge",
+        "weeks": "week 1",
+        "topics": "What makes a carbon atom carbon?",
+        "notebooks": [
+          {
+            "id": "ls01",
+            "title": "Open lesson",
+            "path": "life/ls01.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "ls02",
+        "title": "Bonds and molecules",
+        "weeks": "week 2",
+        "topics": "Why does H₂O describe a particular substance?",
+        "notebooks": [
+          {
+            "id": "ls02",
+            "title": "Open lesson",
+            "path": "life/ls02.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "ls03",
+        "title": "Water and polarity",
+        "weeks": "week 3",
+        "topics": "Why do water drops cling together?",
+        "notebooks": [
+          {
+            "id": "ls03",
+            "title": "Open lesson",
+            "path": "life/ls03.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "ls04",
+        "title": "Solutions and concentration",
+        "weeks": "week 4",
+        "topics": "Can two different glasses contain the same amount of dissolved material?",
+        "notebooks": [
+          {
+            "id": "ls04",
+            "title": "Open lesson",
+            "path": "life/ls04.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "ls05",
+        "title": "Acids, bases and pH",
+        "weeks": "week 5",
+        "topics": "Why is a change of one pH unit a big difference?",
+        "notebooks": [
+          {
+            "id": "ls05",
+            "title": "Open lesson",
+            "path": "life/ls05.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "ls06",
+        "title": "Energy and reactions",
+        "weeks": "week 6",
+        "topics": "Why can an energetically favourable change be slow?",
+        "notebooks": [
+          {
+            "id": "ls06",
+            "title": "Open lesson",
+            "path": "life/ls06.ipynb"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "life7",
+    "title": "Biology from first principles",
+    "desc": "Life Sciences · Weeks 7–22",
+    "units": [
+      {
+        "id": "ls07",
+        "title": "Carbon and biological building blocks",
+        "weeks": "week 7",
+        "topics": "How can a small set of atoms make such different materials?",
+        "notebooks": [
+          {
+            "id": "ls07",
+            "title": "Open lesson",
+            "path": "life/ls07.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "ls08",
+        "title": "The living cell",
+        "weeks": "week 8",
+        "topics": "Why are so many cells microscopic?",
+        "notebooks": [
+          {
+            "id": "ls08",
+            "title": "Open lesson",
+            "path": "life/ls08.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "ls09",
+        "title": "Membranes and diffusion",
+        "weeks": "week 9",
+        "topics": "How can random motion produce a directed flow?",
+        "notebooks": [
+          {
+            "id": "ls09",
+            "title": "Open lesson",
+            "path": "life/ls09.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "ls10",
+        "title": "Proteins and enzymes",
+        "weeks": "week 10",
+        "topics": "Why does a busy enzyme eventually reach a speed limit?",
+        "notebooks": [
+          {
+            "id": "ls10",
+            "title": "Open lesson",
+            "path": "life/ls10.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "ls11",
+        "title": "ATP and coupled work",
+        "weeks": "week 11",
+        "topics": "How can a cell pay for an uphill process?",
+        "notebooks": [
+          {
+            "id": "ls11",
+            "title": "Open lesson",
+            "path": "life/ls11.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "ls12",
+        "title": "Cellular respiration",
+        "weeks": "week 12",
+        "topics": "Why does oxygen matter to the usable energy supply?",
+        "notebooks": [
+          {
+            "id": "ls12",
+            "title": "Open lesson",
+            "path": "life/ls12.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "ls13",
+        "title": "DNA and RNA",
+        "weeks": "week 13",
+        "topics": "How can a molecule preserve information?",
+        "notebooks": [
+          {
+            "id": "ls13",
+            "title": "Open lesson",
+            "path": "life/ls13.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "ls14",
+        "title": "From message to protein",
+        "weeks": "week 14",
+        "topics": "Why can cells with similar DNA behave differently?",
+        "notebooks": [
+          {
+            "id": "ls14",
+            "title": "Open lesson",
+            "path": "life/ls14.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "ls15",
+        "title": "Cell division and renewal",
+        "weeks": "week 15",
+        "topics": "Why must a cell copy its information before dividing?",
+        "notebooks": [
+          {
+            "id": "ls15",
+            "title": "Open lesson",
+            "path": "life/ls15.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "ls16",
+        "title": "Inheritance and probability",
+        "weeks": "week 16",
+        "topics": "Why can a trait skip a generation?",
+        "notebooks": [
+          {
+            "id": "ls16",
+            "title": "Open lesson",
+            "path": "life/ls16.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "ls17",
+        "title": "Evolution and evidence",
+        "weeks": "week 17",
+        "topics": "How can a population change without a plan?",
+        "notebooks": [
+          {
+            "id": "ls17",
+            "title": "Open lesson",
+            "path": "life/ls17.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "ls18",
+        "title": "Tissues and organ systems",
+        "weeks": "week 18",
+        "topics": "How do separate cells become an organ?",
+        "notebooks": [
+          {
+            "id": "ls18",
+            "title": "Open lesson",
+            "path": "life/ls18.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "ls19",
+        "title": "Electrical signals in cells",
+        "weeks": "week 19",
+        "topics": "How does a cell act like a tiny electrical circuit?",
+        "notebooks": [
+          {
+            "id": "ls19",
+            "title": "Open lesson",
+            "path": "life/ls19.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "ls20",
+        "title": "Defence and immune memory",
+        "weeks": "week 20",
+        "topics": "Why can a second encounter produce a different response?",
+        "notebooks": [
+          {
+            "id": "ls20",
+            "title": "Open lesson",
+            "path": "life/ls20.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "ls21",
+        "title": "Hormones and regulation",
+        "weeks": "week 21",
+        "topics": "Why can a broadcast signal affect only certain cells?",
+        "notebooks": [
+          {
+            "id": "ls21",
+            "title": "Open lesson",
+            "path": "life/ls21.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "ls22",
+        "title": "Ageing and repair",
+        "weeks": "week 22",
+        "topics": "Why can two tissues age at different rates?",
+        "notebooks": [
+          {
+            "id": "ls22",
+            "title": "Open lesson",
+            "path": "life/ls22.ipynb"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "life23",
+    "title": "Human physiology and neuroscience",
+    "desc": "Life Sciences · Weeks 23–34",
+    "units": [
+      {
+        "id": "ls23",
+        "title": "Circulation and the heart",
+        "weeks": "week 23",
+        "topics": "How can a pump serve two circuits at once?",
+        "notebooks": [
+          {
+            "id": "ls23",
+            "title": "Open lesson",
+            "path": "life/ls23.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "ls24",
+        "title": "Breathing and gas exchange",
+        "weeks": "week 24",
+        "topics": "Why does shallow breathing change effective ventilation?",
+        "notebooks": [
+          {
+            "id": "ls24",
+            "title": "Open lesson",
+            "path": "life/ls24.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "ls25",
+        "title": "Digestion and absorption",
+        "weeks": "week 25",
+        "topics": "How does a piece of bread become material available to cells?",
+        "notebooks": [
+          {
+            "id": "ls25",
+            "title": "Open lesson",
+            "path": "life/ls25.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "ls26",
+        "title": "Kidneys and mass balance",
+        "weeks": "week 26",
+        "topics": "How can a substance be filtered yet retained?",
+        "notebooks": [
+          {
+            "id": "ls26",
+            "title": "Open lesson",
+            "path": "life/ls26.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "ls27",
+        "title": "Muscle and leverage",
+        "weeks": "week 27",
+        "topics": "Why can a muscle exert much more force than the load in your hand?",
+        "notebooks": [
+          {
+            "id": "ls27",
+            "title": "Open lesson",
+            "path": "life/ls27.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "ls28",
+        "title": "Endocrine feedback",
+        "weeks": "week 28",
+        "topics": "How can the same controller settle smoothly or overshoot?",
+        "notebooks": [
+          {
+            "id": "ls28",
+            "title": "Open lesson",
+            "path": "life/ls28.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "ls29",
+        "title": "Neurons and thresholds",
+        "weeks": "week 29",
+        "topics": "How can many small signals trigger one impulse?",
+        "notebooks": [
+          {
+            "id": "ls29",
+            "title": "Open lesson",
+            "path": "life/ls29.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "ls30",
+        "title": "Synapses and timing",
+        "weeks": "week 30",
+        "topics": "Why can two closely spaced messages matter more than two separated ones?",
+        "notebooks": [
+          {
+            "id": "ls30",
+            "title": "Open lesson",
+            "path": "life/ls30.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "ls31",
+        "title": "Vision and sensory coding",
+        "weeks": "week 31",
+        "topics": "Why is a sudden change in light so noticeable?",
+        "notebooks": [
+          {
+            "id": "ls31",
+            "title": "Open lesson",
+            "path": "life/ls31.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "ls32",
+        "title": "Reflexes and motor control",
+        "weeks": "week 32",
+        "topics": "How can a response begin before conscious awareness?",
+        "notebooks": [
+          {
+            "id": "ls32",
+            "title": "Open lesson",
+            "path": "life/ls32.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "ls33",
+        "title": "Learning and memory",
+        "weeks": "week 33",
+        "topics": "Why can a page feel familiar while its explanation remains hard to recall?",
+        "notebooks": [
+          {
+            "id": "ls33",
+            "title": "Open lesson",
+            "path": "life/ls33.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "ls34",
+        "title": "Capstone — the exercising body",
+        "weeks": "week 34",
+        "topics": "How do lungs, heart, blood and muscle cooperate when you cycle uphill?",
+        "notebooks": [
+          {
+            "id": "ls34",
+            "title": "Open lesson",
+            "path": "life/ls34.ipynb"
+          }
+        ]
+      }
+    ]
+  }
+]);
+// End Life Sciences

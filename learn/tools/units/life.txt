@@ -1,0 +1,305 @@
+Atoms and charge|2
+What makes a carbon atom carbon?
+Everything in a cell consists of atoms. The nucleus at the centre contains positively charged protons and uncharged neutrons. Negatively charged electrons occupy the surrounding space. Count the protons to identify an element. Six always means carbon. Changing the neutron count gives another isotope of carbon. Changing the electron count changes the charge. An electrically charged atom is an ion. Picture a balance sheet with one positive entry per proton and one negative entry per electron.
+Protons|Element identity|Chemical possibilities
+What decides the element?|Number of protons|Number of electrons|Carbon ions still have six protons.
+Electrons|12|6|6-u|Net charge (elementary units)|Keep six protons fixed. Where does the sign change?
+Eight protons and ten electrons. Net charge?|-2|Count positive and negative entries separately.|8 − 10 = −2. The atom has gained two negative charges.
+An atom gains a neutron. What changes?|Its mass|Its net electric charge|Neutrons add mass without contributing electric charge.
+
+Bonds and molecules|7
+Why does H₂O describe a particular substance?
+Atoms can share electrons. A shared pair makes a single covalent bond. In water, one oxygen shares a pair with each of two hydrogens. The small 2 counts hydrogen atoms in one molecule. A molecule is a group of atoms held together as a unit. Table salt has a different structure. Positive sodium ions and negative chloride ions attract throughout a crystal. Its formula NaCl gives their ratio. It does not imply isolated pairs in that crystal.
+Shared electrons|Covalent bonds|Molecular structure
+What holds hydrogen to oxygen inside water?|Shared electrons|Shared protons|The nuclei stay separate while electrons occupy the bond.
+Water molecules|20|3|2*u|Hydrogen atoms|Count hydrogen atoms when you double the number of molecules.
+How many atoms in four CO₂ molecules?|12|Include the carbon.|Each has one carbon and two oxygens. Four groups of three give twelve.
+In crystalline salt, what does NaCl specify?|A one-to-one ion ratio|One isolated molecule per crystal|Opposite charges attract in an extended lattice.
+
+Water and polarity|11
+Why do water drops cling together?
+Oxygen pulls shared electrons closer than hydrogen does. This leaves oxygen slightly negative and the hydrogens slightly positive. Water is bent, so those uneven pulls do not cancel. This separation of charge is polarity. A hydrogen on one molecule can attract the oxygen of a neighbour. Such hydrogen bonds continually break and reform. Together they create cohesion and contribute to the energy needed to evaporate water. This is one reason evaporation cools skin.
+Unequal sharing|Partial charges|Attraction between neighbours
+Which connection links neighbouring water molecules?|A hydrogen bond|The covalent O–H bond inside one molecule|The shared electron pair holds one molecule together. The weaker attraction links neighbours.
+Drops|12|4|u**(1/3)|Total area relative to one drop|Split a fixed volume into equal spherical drops. Each radius scales as the inverse cube root of the count. What happens to total exposed area?
+Eight equal drops each have half the original radius. Combined area relative to the original?|2|Area scales with radius squared.|Eight times one quarter gives twice the area. This geometry alone cannot predict evaporation speed.
+What leaves a surface when pure water evaporates normally?|Intact water molecules|Separate hydrogen and oxygen atoms|Escaping the liquid mainly overcomes attractions between molecules.
+
+Solutions and concentration|3
+Can two different glasses contain the same amount of dissolved material?
+The substance that dissolves is the solute. The surrounding liquid is the solvent. Concentration tells us how much solute occupies each unit of solution volume. Divide the amount by the final volume. For example, 12 grams in 3 litres gives 4 grams per litre. Adding water spreads the same amount through a larger volume. In biology you will also meet the mole, a counting unit for particles, and molarity, the number of moles per litre of solution.
+Fixed solute|More volume|Lower concentration
+What stays fixed when only solvent is added without loss?|Solute amount|Concentration|The denominator grows while the numerator stays constant.
+Litres|10|3|12/u|Concentration (g/L)|Predict the effect of going from three to six litres with 12 g of solute.
+A solution holds 15 grams in 5 litres. How many g/L?|3|Divide amount by volume.|15 g divided by 5 L gives 3 g/L.
+Two equal volumes have equal mass concentrations. What must match?|Mass of solute|Number of solute particles regardless of substance|Equal masses can contain different numbers of particles if their individual masses differ.
+
+Acids, bases and pH|14
+Why is a change of one pH unit a big difference?
+An acid can donate a proton. A base can accept one. In water a transferred proton associates with water, forming hydronium. We often write H⁺ as shorthand. In a dilute ideal solution pH is approximately the negative base-ten logarithm of the H⁺ concentration in moles per litre. A logarithm asks which exponent gives a number. For 10⁻⁶ the exponent is −6, so pH is 6. A buffer takes up or releases protons and reduces pH changes within a limited range.
+More available H⁺|Higher H⁺ activity|Lower pH
+Which has more H⁺ activity?|pH 5|pH 6|The negative sign reverses the order.
+pH|10|7|10.**(7-u)|H⁺ activity relative to pH 7|Compare pH 7, 6 and 5. Read the vertical axis logarithmically.
+How many times greater is H⁺ activity at pH 4 than pH 6?|100|Each unit contributes a factor of ten.|10² gives 100.
+What happens when a buffer exhausts its capacity?|Further inputs can shift pH sharply|It holds pH constant forever|Only a finite amount of material is available to accept or donate protons.
+
+Energy and reactions|5
+Why can an energetically favourable change be slow?
+A chemical reaction rearranges atoms. Breaking a bond requires energy and forming a bond releases energy. The net energy balance depends on both. Even a downhill process may first pass through a high-energy arrangement. This initial hurdle is the activation barrier. A catalyst provides a route over a smaller barrier. Compare walking over a hill with taking a lower pass between the same villages. The altitude difference between the villages stays fixed.
+Alternative route|Lower barrier|Faster conversion
+What changes under catalysis?|The path between states|The energy difference between the endpoints|A catalyst changes the barrier in both directions.
+Barrier|20|12|u*np.sin(np.pi*z)**2-4*z|Relative energy (model units)|Lower the hump. Check the two endpoints of this schematic path.
+Breaking bonds absorbs 30 units and forming bonds releases 45. Net energy change of the reacting system?|-15|Treat energy entering as positive.|30 − 45 = −15. The surroundings receive 15 units.
+Can a downhill process have an initial barrier?|Yes, it may still be slow|No, it must finish instantly|The initial hurdle and the overall energy balance answer different questions.
+
+Carbon and biological building blocks|3
+How can a small set of atoms make such different materials?
+Carbon commonly forms four covalent bonds. It can connect to itself in chains, branches and rings. The arrangement matters as much as the inventory. Cells use sugars for energy and structure, amino acids to build proteins, and nucleotides to build DNA and RNA. Lipids include fats and membrane components. Many large biological molecules are polymers, long chains of repeating building blocks called monomers. Fats belong to a different structural family.
+Building blocks|Order and connections|Molecular properties
+What is the repeating building block of a protein?|An amino acid|A nucleotide|Nucleotides are building blocks of nucleic acids.
+Blocks|20|5|u-1|Links in one open chain|Draw five beads in a line. Count the links between consecutive beads.
+How many links connect 12 beads in one unbranched open chain?|11|The first bead needs no link.|Each additional bead adds one link, giving 12 − 1.
+Two molecules contain the same numbers of each atom. Must they have identical properties?|No, their arrangements can differ|Yes, composition alone fixes structure|Different connections or spatial arrangements can change molecular behaviour.
+
+The living cell|4
+Why are so many cells microscopic?
+A cell is a bounded living unit. Its plasma membrane separates the interior from the surroundings. The fluid region inside contains molecular machinery including ribosomes, which build proteins. In animal and plant cells a nucleus houses most DNA. Bacteria lack a membrane-bound nucleus. A larger cell needs to serve a larger volume through its surface. For a cube of side L the six faces give area 6L² while volume is L³. Their ratio falls as the cell grows.
+Longer sides|Less area per volume|Greater exchange challenge
+Which structure occurs in both bacterial and animal cells?|Ribosomes|A membrane-bound nucleus|Both make proteins even though they organise their DNA differently.
+Side length|12|2|6/u|Area per volume (inverse length)|Predict what doubling side length does to the exchange area per unit volume.
+For a cube of side 3, what is surface area divided by volume?|2|Cancel L² in 6L²/L³.|54 square units divided by 27 cubic units gives 2 per unit length.
+Which change increases surface area at similar volume?|Adding folds|Smoothing out the folds|Folds add exposed membrane, a principle also used in the intestine.
+
+Membranes and diffusion|5
+How can random motion produce a directed flow?
+A phospholipid has a water-friendly head and water-avoiding tails. In water these molecules form two layers with tails facing inward. Small nonpolar molecules can pass relatively easily. Charged particles often need protein channels. For a permeable neutral solute, random crossings occur in both directions. More particles on one side mean more chances to cross from that side. At equal concentrations opposing crossings balance. Osmosis describes net water movement through a selectively permeable barrier.
+Concentration difference|Unequal crossings|Net diffusion
+At equilibrium what happens to individual particles?|They still cross both ways|They stop moving|Equal opposing flows cancel in the total.
+Left level|20|15|u-10|Net flow to right (model units)|The right side stays at 10. When does flow reverse in this linear model?
+Nine particles cross rightward and four leftward. Net number to the right?|5|Give the two directions opposite signs.|9 − 4 = 5 even though thirteen crossings occurred.
+At equal pressure only water can cross. Which side initially gains water in an ideal dilute system?|The side with more dissolved particles per volume|The side with fewer dissolved particles per volume|The more concentrated solution has lower water chemical potential.
+
+Proteins and enzymes|6
+Why does a busy enzyme eventually reach a speed limit?
+A protein chain folds into a three-dimensional structure. Some proteins act as catalysts called enzymes. A reacting molecule called the substrate binds at an active site. The enzyme helps conversion and releases the product. When most sites are occupied, extra substrate makes little difference. One simple model gives rate = maximum rate × S/(K + S), where S is substrate concentration and K is the concentration at half speed. Some enzymes follow more complex rules.
+More substrate|More occupied sites|Rate approaches a ceiling
+What is K in this model?|The concentration at half speed|The maximum speed|Setting S equal to K makes the fraction one half.
+Substrate|40|5|100*u/(5+u)|Rate (relative units)|With K = 5, compare the gain from 5 to 10 with the gain from 30 to 35.
+At maximum speed 80 and S equal to K, what is the rate?|40|Substitute K for S.|80 × K/(2K) = 40.
+Why can changing a protein’s shape change its function?|Its binding surface can change|Its atoms must change into new elements|The geometry and charge pattern of the active site matter.
+
+ATP and coupled work|6
+How can a cell pay for an uphill process?
+ATP is a small molecule that transfers chemical free energy. Its reaction with water produces ADP and inorganic phosphate. Under typical cellular conditions the products have lower free energy overall. Breaking a bond alone costs energy. The complete reaction makes energy available. A protein can physically couple that reaction to work such as moving ions against a gradient. The cell spends energy from other sources to remake ATP. Think of a rechargeable carrier with rapid turnover.
+ATP conversion|Protein changes shape|Work against a gradient
+Where does the favourable balance come from?|The complete reaction|Breaking a bond by itself|Both the initial and final molecular environments contribute.
+Work cost|16|6|u-10|Combined free energy (model units)|A coupled reaction supplies a change of −10. Find the boundary between downhill and uphill.
+A coupled pair has changes of −12 and +7 units. Net change?|-5|Add the signed changes.|−12 + 7 = −5. The combined change is downhill.
+Is merely placing two independent reactions nearby sufficient for coupling?|No, a shared mechanism must link them|Yes, proximity guarantees energy transfer|A common intermediate or mechanical linkage connects the processes.
+
+Cellular respiration|7
+Why does oxygen matter to the usable energy supply?
+Glucose contains carbon, hydrogen and oxygen. In glycolysis the cell splits glucose into two smaller molecules in the cytoplasm. Further reactions in mitochondria release carbon dioxide and transfer electrons to carriers. Electrons then move down a chain, providing energy to pump protons across an inner membrane. Oxygen accepts electrons at the end and contributes to water formation. Protons returning through ATP synthase drive ATP production, rather like water turning a turbine.
+Electron transfer|Proton gradient|ATP synthesis
+What accepts electrons at the end of aerobic respiration?|Oxygen|Carbon dioxide|Carbon dioxide carries away carbon during oxidation of fuel.
+Glucose|10|2|6*u|CO₂ molecules on complete oxidation|Follow carbon atoms only. Each glucose contains six carbons and each carbon dioxide contains one.
+How many CO₂ molecules result from complete oxidation of three glucose molecules?|18|Conserve carbon.|Three groups of six carbon atoms require eighteen CO₂ molecules.
+What directly drives the ATP synthase turbine in this example?|Protons moving down their gradient|Carbon dioxide leaving the cell|The electrochemical difference across the membrane stores usable energy.
+
+DNA and RNA|14
+How can a molecule preserve information?
+DNA is a chain whose building blocks carry one of four bases, abbreviated A, T, C and G. In a double helix two chains run in opposite directions. A pairs with T and C with G. The order along a strand carries information. A gene is a region that contributes to a functional product. RNA usually has a single strand and uses U in place of T. Some RNA molecules carry messages, others perform structural or catalytic jobs.
+Base order|Stored information|Possible cellular messages
+Which base pairs with C in ordinary double-stranded DNA?|G|T|The standard pairs are C with G and A with T.
+Base pairs|30|10|2*u|Total bases in two strands|Count the individual bases on both sides of a DNA ladder.
+A double helix contains 18 base pairs. How many individual bases?|36|Each rung has two sides.|18 × 2 = 36 bases.
+Does every RNA molecule carry a protein recipe?|No, some RNA has structural roles|Yes, all RNA is messenger RNA|Ribosomal RNA is part of the machinery itself.
+
+From message to protein|15
+Why can cells with similar DNA behave differently?
+Transcription produces an RNA copy of information in DNA. Translation uses messenger RNA to guide the order of amino acids. A ribosome reads groups of three bases called codons. Transfer RNA brings amino acids. A stop codon ends translation without adding an amino acid. The resulting chain folds and may undergo further changes. Cells regulate which messages they produce and how long those messages persist. A muscle cell and a nerve cell use different parts of a largely shared library.
+DNA information|RNA message|Amino acid chain
+Which step reads messenger RNA at a ribosome?|Translation|Transcription|Transcription makes RNA. Translation builds the chain.
+Coding triplets|20|6|3*(u+1)|Bases including one stop codon|Count only amino-acid codons plus one stop. Leave untranslated regions out.
+A simplified message has 10 triplets including one final stop. How many amino acids?|9|The stop is punctuation.|Ten triplets minus one stop gives nine residues.
+Why can two cell types have different proteins?|They express different sets of genes|Each type must have an entirely different genetic code|Different selections of messages lead to different products.
+
+Cell division and renewal|10
+Why must a cell copy its information before dividing?
+A chromosome is a DNA molecule packaged with proteins. Before ordinary cell division each chromosome is copied into two linked sister chromatids. During mitosis the copies separate into two nuclei. Cytokinesis divides the cell body. A typical human body cell has 46 chromosomes. After copying there are 92 chromatids, still counted as 46 duplicated chromosomes until separation. Each daughter normally receives 46 chromosomes. Some mature cells rarely divide.
+DNA copied|Copies separated|Two daughter cells
+What doubles immediately during DNA replication?|DNA amount|Number of cells|One cell can contain twice its earlier DNA amount.
+Chromosomes|12|4|2*u|Chromatids after copying|Start with the selected number of single-chromatid chromosomes. Count both sisters.
+A cell starts with 8 chromosomes. How many chromatids immediately after replication?|16|Count two copies of each.|8 × 2 = 16 chromatids.
+What physically divides the cell body?|Cytokinesis|Copying DNA|Copying preserves information. Cytokinesis partitions the cell contents.
+
+Inheritance and probability|12
+Why can a trait skip a generation?
+Different versions of a gene are alleles. In a simple two-copy example a person inherits one allele from each parent. A carrier with alleles A and a passes either with equal probability under ordinary segregation. For two such parents the four equally likely combinations are AA, Aa, aA and aa. If only aa shows the trait, the probability is one quarter. This is a deliberately narrow model. Many traits depend on multiple genes and the environment.
+Parental alleles|Chance combinations|Trait probabilities
+What does dominant mean in this simple model?|One copy can determine the observed trait|The allele must be common|Frequency and dominance describe different properties.
+Families|40|8|u/4|Expected aa outcomes, one child each|Compare the expected count with a guaranteed count. Could a single family have a quarter of a child?
+Two Aa parents. What percentage of children are expected to have exactly one a?|50|Count Aa and aA.|Two of four possibilities give 50%.
+After one aa child, what happens to the next independent probability?|It remains one quarter|It must drop to compensate|Past outcomes do not change the parental alleles.
+
+Evolution and evidence|18
+How can a population change without a plan?
+Individuals differ. Some differences are inherited. When inherited differences affect reproductive success, their frequencies can change across generations. Imagine birds with different beak depths on an island where available seeds change. Birds already able to eat the remaining food may leave more descendants. No bird needs to anticipate the change. Chance sampling, called genetic drift, can also shift frequencies. A changed frequency alone cannot tell us which process caused it.
+Inherited variation|Different reproductive outcomes|Population change
+What changes across generations in evolution?|The distribution of inherited traits|Each individual deliberately redesigns itself|Selection acts on differences that already exist.
+Sample size|100|25|50/np.sqrt(u)|Sampling SD (percentage points)|For independent observations with a 50% chance, uncertainty scales as 50 divided by the square root of the count. Compare 25 and 100.
+Out of 80 observed birds, 20 have deep beaks. What percentage is that?|25|Divide part by whole.|20/80 × 100 = 25%.
+A small sample differs from the original population. Does that prove selection?|No, sampling alone can shift a proportion|Yes, every change proves selection|Random variation is especially visible in small samples.
+
+Tissues and organ systems|33
+How do separate cells become an organ?
+A tissue is an organised group of cells and surrounding material. Epithelial tissue lines surfaces. Connective tissue supports and binds. Muscle produces force. Nervous tissue carries signals. An organ combines tissues for a task. In the intestine, the lining takes up nutrients, connective tissue supports vessels, muscle moves contents and nerves coordinate activity. Tiny folds give the lining more contact area within limited space.
+Specialised cells|Cooperating tissues|Organ function
+What category best describes an intestine containing several tissues?|Organ|Single cell|An organ combines multiple tissue types.
+Folds|12|4|10+2*u|Exposed length (schematic units)|Start with a line of length 10. Each rectangular fold adds two vertical sides of length one. What changes if the width stays fixed?
+A flat length of 10 gains six folds adding two units each. New length?|22|Keep the original length.|10 + 2 × 6 = 22.
+Which tissue supplies the force to move intestinal contents?|Muscle|Epithelium|The lining handles exchange, while muscle contracts.
+
+Electrical signals in cells|35
+How does a cell act like a tiny electrical circuit?
+An ion carries electric charge. An unequal distribution of ions and selective membrane permeability can produce a voltage. Define membrane voltage as the inside potential minus the outside potential. A thin insulating membrane separates charges like a capacitor. Ion channels offer conducting paths. Pumps maintain the underlying gradients using energy. A neuron can use rapid changes in channel opening to send a signal along its axon, the long output part of the cell.
+Ion gradients|Selective permeability|Membrane voltage
+What does a negative membrane voltage indicate?|The inside is at lower potential|The inside contains no positive ions|A tiny local imbalance can create voltage despite many ions of both signs.
+Inside mV|100|30|u-70|Voltage relative to outside (mV)|Use an arbitrary reference with outside fixed at +70 mV. Find the point of zero difference.
+Inside potential is 15 mV and outside is 60 mV relative to a common reference. Membrane voltage?|-45|Inside minus outside.|15 − 60 = −45 mV.
+What resembles the insulating layer in a capacitor?|The lipid membrane|The conducting fluid alone|The membrane separates conducting solutions and can store separated charge.
+
+Defence and immune memory|42
+Why can a second encounter produce a different response?
+Skin and other surfaces form barriers. Innate defences respond rapidly to broad signs of damage or intrusion. Adaptive immunity recognises particular molecular features called antigens. B cells can give rise to cells that release antibodies. T cells have several roles, including coordinating responses. Some cells persist as memory cells. A later encounter may therefore start from a different state. Memory varies in duration and cannot guarantee complete protection.
+Recognition|Adaptive response|Memory cells
+Which component can persist after the first response?|Memory cells|Only the original stimulus|Some cells remain after the stimulus disappears.
+Time|20|5|100*0.5**(u/5)|Remaining short-lived signal (%)|A fictional signal halves every five time units. Does losing that signal establish that memory cells are gone?
+A signal starts at 80 and halves twice. What remains?|20|Apply each halving to the remaining amount.|80 to 40 to 20. This is an arithmetic example only.
+Can one short-lived measurement describe all immune memory?|No, distinct components persist differently|Yes, all components follow one curve|A signal and a population of memory cells are different quantities.
+
+Hormones and regulation|37
+Why can a broadcast signal affect only certain cells?
+A hormone is a chemical messenger carried to other tissues. A receptor is a molecule that recognises a signal and starts a response. Only cells with suitable machinery respond. In negative feedback, the response reduces the original disturbance. Imagine a heating controller that reduces power when a room warms. In the body, several interacting signals often share the job and responses can be delayed.
+Messenger|Matching receptor|Target response
+What allows a cell to recognise a particular hormone?|A suitable receptor|Location anywhere in the bloodstream|Exposure alone does not determine sensitivity.
+Signal|30|5|100*u/(5+u)|Occupied receptors (%)|In this simplified binding model, compare the curve with enzyme saturation in week 10.
+Out of 120 receptor sites, 30 are occupied. What percentage?|25|Divide occupied by total.|30/120 × 100 = 25%.
+A response reduces the initiating disturbance. What is this called?|Negative feedback|Positive feedback|Negative feedback opposes the change, even if it increases an output such as heating.
+
+Ageing and repair|4
+Why can two tissues age at different rates?
+Cells face ongoing damage to proteins, DNA and other structures. Repair, recycling and cell replacement help maintain function. Some cells enter a persistent state of arrested division called senescence. Ageing involves multiple interacting changes, including changes in communication between cells. A bookkeeping model can illustrate one idea, the difference between damage arriving and damage removed. It cannot give an individual biological age or predict a lifespan.
+Ongoing damage|Partial repair|Residual burden
+What does a balance model leave out?|Differences between tissues and repair mechanisms|The idea of a net change|A single total hides many distinct processes.
+Repair|10|5|np.maximum(0,20+(6-u)*z*5)|Residual burden (toy units)|Begin with 20, add six units per period and remove the selected amount. Which setting keeps the level steady?
+Start at 20 with six units arriving and four removed per period. Total after three periods?|26|Find the net addition per period.|20 + 3 × (6 − 4) = 26.
+Can equal measured damage prove equal remaining lifespan?|No, other mechanisms matter|Yes, this curve predicts lifespan|The model has no individual survival data or representation of other causes.
+
+Circulation and the heart|19
+How can a pump serve two circuits at once?
+The right side of the heart pumps blood through the lungs. Blood returns to the left side, which sends it through the body. Valves limit reverse flow. An artery carries blood away from the heart, a vein toward it. The volume pumped per beat is stroke volume. Multiply by beats per minute to obtain cardiac output. In steady conditions both sides must pump the same average amount or blood would accumulate in one circuit.
+Right heart|Lungs|Left heart and body
+What defines an artery?|Direction away from the heart|High oxygen in every case|The pulmonary artery carries blood toward the lungs for oxygen uptake.
+Beats/min|120|70|u*70/1000|Output (L/min)|Hold stroke volume at 70 mL. Does doubling rate always double output if filling also changes?
+A pump delivers 60 mL per beat at 80 beats per minute. Litres per minute?|4.8|Convert 1,000 mL to one litre.|60 × 80 = 4,800 mL/min = 4.8 L/min.
+If the right side persistently pumped more than the left, where would blood accumulate?|The pulmonary circuit|Nowhere because both flows are independent|The lungs lie between the two pumps.
+
+Breathing and gas exchange|22
+Why does shallow breathing change effective ventilation?
+Air passes through conducting airways into tiny sacs called alveoli. Nearby capillaries carry blood. Oxygen and carbon dioxide diffuse down their own partial pressure gradients across a thin barrier. Partial pressure describes the contribution of one gas to total pressure. Part of each breath remains in conducting passages, called anatomical dead space. Subtract this volume from breath size before multiplying by breaths per minute to estimate fresh air reaching the exchange region.
+Air movement|Alveolar exchange|Blood gas transport
+Where does most gas exchange take place?|Alveoli|The conducting windpipe|The thin alveolar surface lies close to capillaries.
+Breaths/min|30|12|6-.15*u|Fresh ventilation (L/min)|Hold total air movement at 6 L/min with 0.15 L dead space per breath. Predict the effect of more frequent smaller breaths.
+Breaths of 0.5 L, dead space 0.15 L and 12 breaths per minute. Fresh L/min?|4.2|Subtract before multiplying.|(0.5 − 0.15) × 12 = 4.2 L/min.
+Two patterns move equal total air. Which wastes more on fixed dead space?|More frequent smaller breaths|Fewer larger breaths|Each breath uses the conducting passages again.
+
+Digestion and absorption|23
+How does a piece of bread become material available to cells?
+Mechanical breakdown exposes surfaces. Digestive enzymes split large food molecules into smaller units. Starch, a chain of sugar units, can yield glucose. Absorption is the separate step in which products cross the intestinal lining. Finger-like villi and smaller microvilli increase exposed area. Many absorbed sugars enter blood travelling toward the liver. Much dietary fat follows a different route through lymphatic vessels.
+Food polymers|Smaller molecules|Transport across lining
+Which step moves products across the lining?|Absorption|Mechanical chewing|Chewing changes particle size before absorption.
+Absorbed %|100|75|40*u/100|Amount absorbed (g)|Assume 40 g already available for absorption. Separate the amount available from the fraction transferred.
+Of 60 g available, 80% crosses the lining. How many grams cross?|48|Convert percent to a fraction.|60 × 0.8 = 48 g.
+Could breakdown be normal while uptake is reduced?|Yes, transport is a separate step|No, digestion guarantees absorption|Movement across an epithelial barrier requires its own mechanisms.
+
+Kidneys and mass balance|25
+How can a substance be filtered yet retained?
+A nephron is a small working unit of a kidney. A filter passes water and many small solutes from blood into a tubule. Reabsorption moves material back toward blood. Secretion moves additional material from blood into the tubule. Excretion is what finally leaves in urine. For one substance over the same period, excreted amount equals filtered amount minus reabsorbed amount plus secreted amount. This resembles inventory accounting with a return flow.
+Filtration|Tubular adjustments|Excretion
+Which flow returns filtered material to blood?|Reabsorption|Secretion|Secretion adds material to the tubule.
+Returned %|100|90|100-u+5|Excreted amount (units)|Filter 100 units and secrete five. Why can some still leave when all initially filtered material returns?
+Filter 80, reabsorb 70 and secrete 4. Amount excreted?|14|Identify flows into the tubule.|80 − 70 + 4 = 14.
+Can excretion exceed filtration for a solute?|Yes, secretion can add more|No, filtration is the only input|Net secretion can contribute additional material.
+
+Muscle and leverage|11
+Why can a muscle exert much more force than the load in your hand?
+Muscle fibres contain overlapping protein filaments. Repeated interactions between actin and myosin slide them past one another using ATP. Tendons transmit force to bones. Around a joint, turning effect or torque equals force times perpendicular distance from the pivot. A tendon close to the elbow acts through a short lever arm. To balance a distant load it must produce a correspondingly larger force. Ignore forearm weight in this example.
+Filament sliding|Tendon tension|Joint torque
+What changes during sliding of muscle filaments?|Their overlap|The length of every filament must shrink|A contractile unit can shorten while filaments retain their length.
+Arm cm|15|5|20*30/u|Balancing muscle force (N)|Balance a 20 N load 30 cm from the pivot. Vary the perpendicular muscle arm.
+10 N at 30 cm is balanced by muscle at 5 cm. Required force in newtons?|60|Equate the two torques.|10 × 30 = 5 × F, giving 60 N.
+Why might a short muscle arm still be useful?|Small muscle shortening can move the hand far|It always minimises muscle force|A lever can trade force for distance and speed.
+
+Endocrine feedback|17
+How can the same controller settle smoothly or overshoot?
+A controlled variable is something the system tends to keep within a range. Rising blood glucose normally promotes insulin release from pancreatic beta cells. Insulin changes uptake and storage and helps restrain glucose production by the liver. Other signals also contribute. To isolate one feedback idea, use a dimensionless error from a target. Each step removes a fraction of the current error. This abstract controller has no clinical units or dosing interpretation.
+Deviation|Opposing response|Updated deviation
+What does feedback use to adjust the next response?|Information about the current state|Only a fixed timetable|The measured deviation influences the correction.
+Gain %|220|60|10*(1-u/100)**np.arange(11)|Remaining error (abstract units)|Compare gains 60, 120 and 210. A correction above 100% overshoots. Does every overshoot grow?
+Starting error 10, remove 60% each step. Error after two steps?|1.6|Keep 40% twice.|10 × 0.4 × 0.4 = 1.6.
+In this model what does a 120% correction do?|Alternates sign while shrinking|Must grow without bound|The remaining multiplier is −0.2. Its magnitude is below one.
+
+Neurons and thresholds|12
+How can many small signals trigger one impulse?
+Dendrites receive many inputs. Changes in membrane voltage spread toward the region where an impulse may start. Excitatory inputs can move voltage toward threshold. Inhibitory inputs can counteract excitation. If threshold is reached, voltage-sensitive channels open in sequence and produce an action potential. A recovery interval follows. Our simplified model adds simultaneous inputs and leaves out their location, timing and the recovery interval.
+Incoming signals|Integration|Threshold event
+Which feature is missing from a simple sum of simultaneous inputs?|Their arrival times|Their combined size|Inputs separated in time may decay before they can add.
+Excitation|20|10|u-4|Net input (threshold 8)|Hold inhibition at four units. Find the smallest excitation that reaches eight net units.
+A neuron model needs 12 net units. Inhibition is 5. Minimum excitation?|17|Net input equals excitation minus inhibition.|17 − 5 = 12.
+Does doubling a suprathreshold input necessarily double a single spike’s size?|No, spike frequency can change instead|Yes, one spike scales linearly|An action potential is a regenerative event with an approximately stereotyped shape.
+
+Synapses and timing|12
+Why can two closely spaced messages matter more than two separated ones?
+A synapse is a junction between cells. At a chemical synapse, an arriving impulse can trigger neurotransmitter release. The transmitter crosses a narrow gap and binds to receptors. The receiving cell’s response fades with time. A second input arriving early can add to what remains. This is temporal summation. The same transmitter can have different effects through different receptors.
+Transmitter release|Receptor binding|Fading response
+What gives an early second input an advantage?|Part of the previous response remains|The first response must have vanished|Residual responses can overlap in time.
+Delay|20|5|6+6*0.5**(u/5)|Combined response (units)|Each impulse adds six. The first contribution halves every five time units. Predict the total at a delay of ten.
+Two impulses add eight each. The first has halved once when the second arrives. Total?|12|Add the new response to the remainder.|4 + 8 = 12.
+Why might one transmitter produce different effects?|Different receptor types|Its name alone determines every effect|Receptors link the signal to different cellular responses.
+
+Vision and sensory coding|14
+Why is a sudden change in light so noticeable?
+Photoreceptors in the retina convert light into electrical changes. Rods support dim-light vision. Cones contribute to colour and fine detail. Retinal circuits compare nearby signals before information travels through the optic nerve. Adaptation adjusts sensitivity to prevailing conditions. Relative contrast is a useful first model. Divide the brightness difference by background brightness. Real perception also depends on neighbouring patterns and time.
+Light|Retinal processing|Signals to the brain
+Which cells contribute most to fine colour discrimination?|Cones|Rods|Different cone types respond to overlapping wavelength ranges.
+Background|100|20|100*5/u|Contrast for a +5 increment (%)|Place the same five-unit increment on backgrounds of 20 and 80. Where is relative contrast larger?
+Brightness rises from 40 to 50. Relative increase in percent?|25|Divide the difference by the background.|10/40 × 100 = 25%.
+Why does a fixed increment have less relative contrast on a brighter background?|It is a smaller fraction of the baseline|The absolute increment has disappeared|The numerator stays fixed and the denominator grows.
+
+Reflexes and motor control|13
+How can a response begin before conscious awareness?
+A receptor detects a change. A sensory neuron carries information toward the spinal cord. Local circuits can activate motor neurons, which carry signals to muscles. Information also travels to the brain. In a stretch reflex, a length-sensitive receptor can help oppose sudden stretching. Total response time includes conduction in both directions, junction delays and muscle activation. A reflex arc illustrates feedback with unavoidable delay.
+Sensory input|Spinal processing|Motor output
+Which pathway carries commands toward a muscle?|Motor neuron|Sensory neuron|Sensory traffic travels toward the central nervous system.
+Speed m/s|100|50|2000/u+10|Latency (ms)|Use a two-metre total path and ten milliseconds of other delays. Why does doubling speed save less than half the total?
+Total path 3 m at 60 m/s plus 10 ms processing. Total milliseconds?|60|Convert seconds to milliseconds.|3/60 = 0.05 seconds or 50 ms. Add 10 ms.
+Must a spinal reflex wait for a conscious decision?|No, local circuits can initiate it|Yes, all movement starts consciously|Spinal pathways can send output while signals continue toward the brain.
+
+Learning and memory|13
+Why can a page feel familiar while its explanation remains hard to recall?
+Encoding forms a representation. Consolidation stabilises some changes over time. Retrieval brings information back into use. Recognition supplies cues that unaided recall lacks. The hippocampus contributes to forming many new memories of facts and events. Skills involve partly different networks. Synaptic plasticity means connections can change with activity. A simple forgetting curve illustrates falling accessibility. It cannot measure a particular learner’s memory from time alone.
+Encoding|Consolidation|Retrieval
+Which task removes more external cues?|Explaining from a blank page|Selecting a familiar sentence|Recognition offers cues that unaided recall lacks.
+Half time|20|5|100*0.5**(z*20/u)|Illustrative recall (%)|Try half-times of five and ten days. Then close the notebook and reconstruct the pathway from week 30.
+In this model recall begins at 100% and halves every five days. Percentage at day ten?|25|Count two half-times.|100 × 0.5 × 0.5 = 25%.
+Does a correct multiple-choice answer alone establish independent explanation?|No, test recall without cues too|Yes, recognition and explanation are equivalent|Familiarity can support choice without a complete mental model.
+
+Capstone — the exercising body|20
+How do lungs, heart, blood and muscle cooperate when you cycle uphill?
+Contracting muscles use ATP more rapidly. Aerobic metabolism depends on oxygen delivery and extraction. Ventilation renews alveolar air. Blood carries oxygen, mostly bound to haemoglobin. The heart supplies flow. Subtract returning venous oxygen content from outgoing arterial content to find extraction per litre of blood. Multiply by blood flow to estimate whole-body oxygen use in steady state. This mass balance is the Fick principle. It cannot on its own identify which organ limits performance.
+Oxygen transport|Tissue extraction|Aerobic energy supply
+Which difference measures oxygen extracted per litre of blood?|Arterial minus mixed venous oxygen content|Heart rate minus breathing rate|The two concentrations must describe the same transported substance.
+Flow L/min|20|5|u*50|Oxygen use (mL/min)|Assume extraction of 50 mL per litre. Compare doubling flow with doubling extraction on paper.
+Flow 8 L/min, arterial content 190 and venous content 120 mL/L. Oxygen use in mL/min?|560|First calculate extraction per litre.|8 × (190 − 120) = 560 mL/min.
+Can the same oxygen use result from different combinations of flow and extraction?|Yes, the product can remain unchanged|No, the product determines both factors uniquely|Doubling one factor and halving the other preserves the product.
