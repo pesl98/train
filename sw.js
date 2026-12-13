@@ -5,13 +5,15 @@
    - /learn/notebooks/ is NOT handled here: JupyterLite registers its own service worker
      (with enableServiceWorkerCache) that caches the notebook app and the Pyodide runtime.
    Bump VERSION whenever you want clients to drop old caches. */
-const VERSION = 'v8';
+const VERSION = 'v9';
 const SHELL = 'pu-shell-' + VERSION;
 const EXT = 'pu-ext-' + VERSION;
 const KATEX = 'https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/';
 const PRECACHE = [
   './', 'index.html', 'manifest.webmanifest',
   'learn/curriculum.js', 'shared/theory.js', 'shared/gate.js',
+  'shared/markets/index.html', 'shared/markets/style.css', 'shared/markets/engine.js',
+  'shared/markets/experiments.js', 'shared/markets/app.js',
   'voltaic/index.html', 'voltaic/style.css', 'voltaic/cpp.js', 'voltaic/sim.js', 'voltaic/theory.js', 'voltaic/app.js',
   'robotics/index.html', 'robotics/app.js',
   'physics/index.html', 'physics/app.js',

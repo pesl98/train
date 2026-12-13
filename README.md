@@ -52,7 +52,7 @@ Results are saved per notebook as `<id>-results.json` in the browser; the hub re
 Year 1: Term 0 diagnostic, Term 1 calculus rebuilt, Term 2 ODEs / linear algebra / dynamics, Term 3 circuits & signals. See `learn/curriculum.js`.
 
 ## Install as an app (PWA)
-Open the hub in Chrome or Edge (from `http://localhost:5178/` or any https host) and choose **Install** in the address bar. The hub and the three labs then work offline, including the maths typesetting (KaTeX). The notebooks work offline after you have opened a notebook once while online: JupyterLite caches itself and the Python runtime as it loads (`jupyter-lite.json` sets `enableServiceWorkerCache`).
+Open the hub in Chrome or Edge (from `http://localhost:5178/` or any https host) and choose **Install** in the address bar. The hub and the labs then work offline, including the maths typesetting (KaTeX). The notebooks work offline after you have opened a notebook once while online: JupyterLite caches itself and the Python runtime as it loads (`jupyter-lite.json` sets `enableServiceWorkerCache`).
 
 - `manifest.webmanifest`, `sw.js`, `shared/pwa.js`, `icons/` (regenerate with `learn/tools/make_icons.py`).
 - After changing app files, bump `VERSION` in `sw.js` so installed copies refresh (they also refresh in the background on the next visit).
@@ -88,3 +88,16 @@ numerical exercise and transfer question. Graph expressions are trusted Python s
 `life.py` adds retrieval exercises after one, four and twelve weeks. The generator refreshes the
 marked section of `learn/curriculum.js`. Keep lesson IDs stable for saved scores.
 Run `python learn/tools/build_notebooks.py` and test a lesson with `python learn/tools/test_notebooks.py ls01`.
+
+## Markets Lab
+
+[Open the options workbench](https://pesl98.github.io/train/shared/markets/index.html#week=9).
+The ten week links on the Finance course map also open their matching experiments.
+The lab uses European contracts, synthetic inputs and seeded simulations. See each experiment’s
+assumptions before comparing outcomes. Pin freezes the first plotted series until you switch
+experiments or unpin it. Copy link and CSV capture the current scenario only.
+Previously saved JupyterLite notebooks may mask new embedded cells. The course map links always
+work independently of those browser copies.
+
+Run `node shared/markets/test.js` to check pricing, implied volatility, Greeks, matched positions,
+risk cancellation and reproducible paths. The lab ships with the existing shared assets.
