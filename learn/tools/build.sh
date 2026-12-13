@@ -9,6 +9,10 @@ $JL/python learn/tools/build_notebooks.py
 W=learn/tools/.wheels
 mkdir -p $W
 [ -n "$(ls $W/ipywidgets-*.whl 2>/dev/null)" ] || $JL/python -m pip download -q --no-deps -d $W ipywidgets==8.1.9 jupyterlab_widgets==3.0.17
+stage=$(mktemp -d)
+trap 'rm -rf "$stage"' EXIT
+$JL/python learn/tools/notebook_links.py stage "$stage"
 rm -rf learn/notebooks
-$JL/jupyter-lite build --contents learn/content --output-dir learn/notebooks \
+$JL/jupyter-lite build --contents "$stage" --output-dir learn/notebooks \
   --piplite-wheels="$(ls $W/ipywidgets-*.whl)" --piplite-wheels="$(ls $W/jupyterlab_widgets-*.whl)"
+$JL/python learn/tools/notebook_links.py verify
