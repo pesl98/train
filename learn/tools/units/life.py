@@ -3,6 +3,7 @@ from pathlib import Path
 import json
 import random
 from nbkit import Book
+from workshop import introduction, workshop
 from life_figures import FIGURES
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -61,7 +62,7 @@ for n, row in enumerate(LESSONS, 1):
     title, chapter = meta.split('|')
     course, slug, first, last = next(c for c in COURSES if c[2] <= n <= c[3])
     key = f'ls{n:02}'
-    path = f'life/{key}.ipynb'
+    path = f'life/{key}-expanded.ipynb'
     MAP.append(dict(id=key, title=title, path=path, question=question))
     b = Book(key, f'Life Sciences {n} — {title}', path)
     b.md(f"""# {title}
@@ -72,6 +73,7 @@ for n, row in enumerate(LESSONS, 1):
 Run the setup cell with Shift+Enter. Replace the three dots in answer cells with a number
 or a quoted letter like **'a'**. No coding background is needed. Leave the graph code unchanged.
 Work in short sessions. Start with the explanation, try the model later and do the problems from memory tomorrow.""")
+    introduction(b)
     if n > 1:
         recall = []
         for prior in (n-1, n-4, n-12):
@@ -106,13 +108,14 @@ Work in short sessions. Start with the explanation, try the model later and do t
         prompt, answer, why = choice(previous[7], n+150)
         b.problem('Two weeks ago', prompt, 'choice', answer,
                   hints=[f'Recall week {n-2}.'], solution=why)
+    workshop(b)
     b.code('report()')
     task = {
         6: 'Sketch two reaction paths with the same endpoints. Explain why a catalyst changes the rate and how this differs from dilution.',
         22: 'Draw a cell from memory. Trace how oxygen, a membrane, a protein and ATP contribute to one piece of cellular work. Add the role of DNA.',
         34: 'Draw the path from an inhaled oxygen molecule to a contracting leg muscle. Compare flow 5 with extraction 50 and flow 10 with extraction 100. Explain the fourfold difference. Link the diagram to weeks 11, 12, 23, 24 and 27. Explain why a heart rate alone cannot establish oxygen consumption.'
     }.get(n, question + ' Use the three ideas above and one measurement from the graph.')
-    b.md('## 4 · Explain without notes\n'+task+'\n\nWrite in English or Dutch. Compare your explanation with the chapter. This part is self-assessed.')
+    b.md('## Final reflection · Explain without notes\n'+task+'\n\nWrite in English or Dutch. Compare your explanation with the chapter. This part is self-assessed.')
     b.code('# My explanation\n# One point to revisit')
 
 
@@ -125,7 +128,7 @@ def write_map():
             units.append(dict(id=key, title=item['title'], weeks=f"week {int(key[2:])}",
                               topics=item['question'], notebooks=[dict(id=key, title='Open lesson', path=item['path'])]))
         groups.append(dict(id='life' if start == 1 else f'life{start}', title=course,
-                           desc=f'Life Sciences · Weeks {start}–{end}', units=units))
+                           desc=f'Life Sciences · Weeks {start}–{end} · Expanded edition with worked cases, model comparisons and independent investigations.', units=units))
     path = ROOT/'curriculum.js'
     marker = '// Generated Life Sciences section'
     original = path.read_text(encoding='utf8')

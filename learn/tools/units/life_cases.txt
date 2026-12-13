@@ -1,0 +1,373 @@
+ls01|Reading an atomic identity card
+An atom is far too small to identify by appearance. Instead use three counts. Atomic number Z counts protons. Mass number A counts protons plus neutrons. Charge in elementary units is protons minus electrons. The same proton count appears in all three relationships. An electron changes the charge with very little effect on mass. A neutron changes the mass number without changing charge.
+Take an oxygen ion with mass number 18 and charge −2. Oxygen has eight protons. Subtract eight from eighteen to find ten neutrons. A negative charge means an excess of electrons. Solve 8 − electrons = −2 to get ten electrons. The two tens are a coincidence. Oxygen-16 with the same charge has eight neutrons and still ten electrons.
+Five oxygen ions have different neutron counts and all have ten electrons. A technician confuses the mass number with the total number of particles including electrons. Which rule matches the catalogue?
+Neutrons|Mass number|6,7,8,9,10|8+u|18+u|14,15,16,17,18|11
+An ion has mass number 23 and 11 protons. Neutron count?|12|Remove the protons from the nuclear total.|23 − 11 = 12.
+The same ion has charge +1. Electron count?|10|Less negative charge gives a positive ion.|11 − electrons = 1, hence ten.
+Does charge −2 identify an element uniquely?|No, different nuclei can have the same excess of electrons|Yes, charge fixes atomic number|Charge records a difference. Both 8 − 10 and 16 − 18 equal −2.
+Make identity cards for neutral carbon-12, neutral carbon-14 and carbon-14 with one extra electron. Cover each label and ask which measurements distinguish each pair.
+In proton, neutron, electron order the cards read (6,6,6), (6,8,6) and (6,8,7). Mass number separates the isotopes. Charge separates the last two. The nucleus determines the element in all three.
+
+ls02|Reading the small numbers in a formula
+In a formula a subscript belongs to the symbol immediately before it, or to the whole group inside preceding parentheses. A coefficient in front multiplies everything. This distinction matters because changing a subscript changes the substance. H₂O contains two hydrogens for each oxygen. H₂O₂ contains two of each. Two water molecules contain four hydrogens and two oxygens.
+Consider Ca(OH)₂. One calcium ion carries charge +2. Each hydroxide group carries −1 and contains one oxygen and one hydrogen. Two groups balance calcium. One formula unit has five atoms in total. Three units therefore contain three calcium atoms, six oxygens and six hydrogens. The total charge stays zero even though individual ions have charge.
+Audit a diagram containing several Ca(OH)₂ formula units. Does the artist repeat both atoms inside the parentheses, or only hydrogen?
+Formula units|Total atoms|1,2,4,6,8|5*u|4*u|5,10,20,30,40|7
+How many oxygen atoms occur in four Al₂(SO₄)₃ units?|48|Work from the innermost group outward.|Four oxygens per sulfate times three groups times four units gives 48.
+How many chloride ions of charge −1 balance five calcium ions of charge +2?|10|First find total positive charge.|Five times +2 gives +10, balanced by ten single negative charges.
+Can changing H₂O to H₂O₂ represent adding another water molecule?|No, the ratio of elements changes|Yes, both contain hydrogen and oxygen|A new molecule of water adds two hydrogens as well as an oxygen.
+Draw a particle ledger for 2H₂ + O₂ → 2H₂O. Then try replacing the product by H₂O₂ while leaving the left side unchanged. Identify the first failed conservation check.
+The initial inventory is four H and two O. Two waters match it. One peroxide leaves two H unused. Two peroxides require four oxygens. Coefficients count units and subscripts define each unit.
+
+ls03|Why condensation releases heat
+Molecules in a liquid have a range of speeds. Some at the surface have enough energy to escape attractions from their neighbours. When they leave, the remaining liquid can cool. In the reverse process a molecule joining liquid water forms attractive interactions and transfers energy to its surroundings. These changes involve the spacing between molecules. The atoms within a molecule stay joined.
+For a rough energy budget use 2.4 kilojoules per gram evaporated. If 10 g leaves a surface and only 4 g actually evaporates while 6 g drips off, evaporative energy removal is 4 × 2.4 = 9.6 kJ. Weighing the original container alone cannot distinguish the two paths. This estimate ignores temperature changes in the dripping liquid.
+A surface loses 20 g of water in each trial. The amount that drips into a collector changes. Compare a model using all lost water with one using only the evaporated portion.
+Dripped grams|Evaporative energy (kJ)|0,5,10,15,20|2.4*(20-u)|48+0*u|48,36,24,12,0|8
+How many grams must evaporate to transfer 18 kJ under this approximation?|7.5|Divide energy by energy per gram.|18/2.4 = 7.5 g.
+A 30 g loss includes 12 g of drips. Energy removed by evaporation in kJ?|43.2|Account for both destinations.|18 g evaporates, transferring 18 × 2.4 = 43.2 kJ.
+Does doubling exposed area guarantee exactly twice the evaporation rate?|No, air movement and humidity also matter|Yes, geometry fixes rate in every environment|A humid layer of air can slow further evaporation.
+Sketch the energy flows for a wet cycling shirt on a dry breezy day and a humid still day. Explain what you would need to measure before comparing the two.
+Record initial and final water masses, drips, time, temperature and humidity. Only the evaporated fraction contributes to this latent heat estimate. Some energy can come from ambient air, so the estimate alone cannot establish body heat loss.
+
+ls04|Amounts that hide behind concentrations
+A concentration is a ratio. When two liquids mix, add the amounts of solute before dividing by the combined volume. Averaging the two concentrations directly gives both containers the same influence, which works only for equal volumes in this simple model. Assume volumes add and the solute stays dissolved.
+Imagine one litre at 12 g/L and three litres at 4 g/L. The first litre contains 12 g. The other three together also contain 12 g. The mixture contains 24 g in 4 L, or 6 g/L. An unweighted average would give 8 g/L. A second check is to multiply the proposed concentration by four litres. That would imply 32 g and create eight grams from nowhere.
+Hold the first litre at 12 g/L. Add different volumes of the 4 g/L liquid. Compare volume weighting with an unweighted mean.
+Added litres|Final g/L|1,2,3,4,7|(12+4*u)/(1+u)|8+0*u|8,6.666667,6,5.6,5|5
+How many grams are present after adding five litres of 4 g/L liquid to the original litre?|32|Calculate the two inventories separately.|12 + 5 × 4 = 32 g.
+How many litres of the weaker liquid bring the mixture to 5 g/L?|7|Set total grams equal to five times total litres.|12 + 4V = 5 + 5V, giving V = 7.
+Can this mixture reach exactly 4 g/L with a finite added volume?|No, the first litre leaves an excess|Yes, seven litres are enough|The excess above 4 g/L is 8/(1 + V), always positive for finite V.
+A calculator reports 8 g/L after every addition. Build a three-column reconciliation of volume, actual grams and implied grams at one, three and seven added litres. Explain why one successful test was misleading.
+At total volumes 2, 4 and 8 L the actual masses are 16, 24 and 40 g. The calculator implies 16, 32 and 64 g. Its first success depended on equal volumes.
+
+ls05|A logarithmic measuring scale
+Think of pH as a compressed axis. A one-unit move towards lower pH represents ten times the hydrogen ion activity. A half unit represents the square root of ten because two such changes make a full unit. To compare readings A and B, divide 10 raised to −A by 10 raised to −B. Subtract the exponents and the ratio becomes 10 raised to B − A.
+A reading of 6.5 compared with 7.0 therefore corresponds to 10 raised to 0.5, about 3.16. An instrument uncertainty of ±0.1 pH corresponds to factors of about 0.794 and 1.259. A symmetric interval in pH becomes asymmetric on the activity scale. A buffer introduces a different question about how much added material is needed to cause the shift.
+A chart claims that twice the pH drop always doubles the activity ratio. Compare its straight-line interpolation between zero and one unit with the logarithmic rule.
+Drop from baseline|Activity ratio|0,0.25,0.5,0.75,1|10.**u|1+9*u|1,1.778279,3.162278,5.623413,10|1.5
+How many times greater is activity at pH 5.2 than at 6.4?|15.84893|Subtract readings in the correct direction.|10 raised to 1.2 gives about 15.85.
+An activity increase by a factor of 1000 starts at pH 8. Final pH?|5|Count powers of ten.|Three powers of ten reduce pH by three units.
+Do equal initial pH values imply equal buffer capacities?|No, the amounts available to absorb a disturbance may differ|Yes, one reading completely describes the solution|A starting state and resistance to change are separate measurements.
+Construct a ruler from pH 4 through 8 in half-unit intervals. Mark activity relative to pH 7. Explain why averaging pH values cannot generally predict the pH after mixing.
+The ratios are 1000, 316.2, 100, 31.62, 10, 3.162, 1, 0.316 and 0.1. The midpoint on this ruler gives a geometric mean of activities. Mixing also depends on volumes and chemical equilibria.
+
+ls06|Rate, direction and equilibrium
+Imagine a reversible change between states A and B. In every time interval a fraction of A becomes B and a fraction of B becomes A. Even at equilibrium individual transitions continue. Equilibrium means the two opposing amounts per interval are equal. Equal flows need not require equal populations.
+Let 20% of A and 10% of B switch in a step. At equilibrium 0.2A = 0.1B, so B = 2A. With 90 units in total, A = 30 and B = 60. Each direction then carries six units. Doubling both rates doubles both flows at that point. Their equality and the final balance are preserved. This simplified example illustrates why faster reactions can reach the same equilibrium sooner.
+For each starting amount of A, let B = 90 − A. A report claims to show the change in B over one step. Decide whether it includes the reverse flow.
+Initial A|Change in B|0,15,30,45,90|0.2*u-0.1*(90-u)|0.2*u|-9,-4.5,0,4.5,18|60
+Start with A = 50 and B = 40. How much B is present after one step?|46|Add forward flow and subtract reverse flow.|40 + 10 − 4 = 46.
+At equilibrium, after doubling both rates, how many units move from B to A each step?|12|Use the equilibrium amount of B.|0.2 × 60 = 12.
+At equilibrium must the forward process stop?|No, both directions can be active|Yes, unchanged totals require zero flow|Balanced nonzero flows preserve the totals.
+Starting with all 90 units in A, calculate three steps with the original rates and three with both rates doubled. Plot both sequences and explain why speed alone does not determine the destination.
+The original B sequence is 18, 30.6, 39.42. Doubling gives 36, 50.4, 56.16. Both approach 60. Verify that A plus B stays 90 after every step.
+
+ls07|How order creates variety
+A chain has both a composition and a sequence. Imagine three positions filled by two different building blocks called A and B. AAB and ABA contain the same inventory but place the B in different surroundings. A connection between distant parts of a folded chain can turn a small local change into a larger change in shape.
+With three possible blocks at every position there are three choices for the first, three choices for each of those at the second and three more at the third. Multiplication gives 27 ordered strings. If the inventory instead requires exactly one of each, only 3 × 2 × 1 = 6 remain. This is a count of possibilities. It cannot say which arrangements are stable or useful.
+A diagram uses three colours of bead with unlimited reuse. One author counts three choices per position by addition. A second multiplies the choices. Order matters.
+Chain length|Ordered sequences|1,2,3,4,5|3.**u|3*u|3,9,27,81,243|6
+Four positions, each with two choices. How many sequences?|16|Multiply two four times.|2⁴ = 16 possible strings.
+A four-bead chain must have precisely one red bead and three identical blue beads. How many distinct sequences?|4|Choose a position for red.|Each of the four positions determines one possible chain.
+Does a count of sequences establish how many have a useful function?|No, function requires additional evidence|Yes, every arrangement is functional|Counting excludes no unstable or poorly folded structures.
+List all binary strings of length four. Group by the number of red beads. Explain why knowing composition usually fails to reconstruct order.
+The five group sizes are 1, 4, 6, 4 and 1. Their sum is 16. Exactly two red beads allow six orders even though the composition is fixed.
+
+ls08|A cell’s exchange budget
+A cube of side L has six faces, each of area L². Its interior contains L³ cubic units. Suppose each surface unit can supply two units of material per hour and each volume unit consumes three. Total supply capacity becomes 12L² while total demand is 3L³. Divide both by 3L². Capacity meets demand only when L is at most four in this toy model.
+Compare one cube of side four with eight cubes of side two. They have the same combined volume of 64. Their exposed areas are 96 and 192 respectively if separated. Smaller compartments also shorten the distance from the centre to a boundary. This gain depends on each surface having access to the surroundings. Faces pressed together cannot be counted as freely exposed.
+A student compares exchange capacity minus demand with total capacity alone. Positive balance means spare capacity and negative balance means unmet demand.
+Side length|Balance per hour|1,2,3,4,5|12*u**2-3*u**3|12*u**2|9,24,27,0,-75|6
+At side four, how many units are consumed in one hour?|192|Multiply volume by demand density.|3 × 4³ = 192.
+If supply per area doubles while consumption stays the same, what is the new largest feasible side?|8|Set 24L² equal to 3L³.|Divide by 3L² to find L = 8.
+Does every additional inner surface increase exchange with the external environment?|No, access to the exterior matters|Yes, all areas count equally|An enclosed partition does not by itself expose the interior to fresh external material.
+Sketch a cube of side six split into 27 separate cubes of side two. Compare total volume, available area, demand and maximum supply. Identify an assumption that fails if the cubes remain stacked.
+Volume stays 216 and demand stays 648. Area rises from 216 to 648, so capacity rises from 432 to 1,296. If stacked tightly, hidden faces do not receive the assumed supply.
+
+ls09|Equilibrium in unequal compartments
+A membrane allows a neutral solute through. The left compartment holds one litre and the right holds three. At the start the left contains 12 units and the right contains none. Assume constant volumes and no active transport. Diffusion tends to equalise concentration. A common concentration c requires c units on the left and 3c on the right. Conservation gives 4c = 12, so the final amounts are three and nine.
+An equal split would give six units on each side. That leaves concentrations of six and two, so there would still be net movement to the right. The distinction between total amount and amount per volume becomes especially important when thinking about cells surrounded by much larger spaces.
+The left volume stays one litre and the total amount stays 12. The right volume varies. Compare an equal split with equal concentration.
+Right volume (L)|Final amount on left|1,2,3,5,11|12/(1+u)|6+0*u|6,4,3,2,1|7
+The left holds 2 L and the right 4 L. With 18 units total, what is the common concentration in units/L?|3|Combine the accessible volumes.|18/6 = 3 units per litre.
+In that same case how many units end on the right?|12|Multiply by right volume.|3 × 4 = 12.
+If permeability is halved but stays positive, does the final distribution change in this model?|No, reaching it takes longer|Yes, exactly half as much crosses eventually|Permeability changes the rate. The condition of equal concentration still sets the final state.
+Invent two different starting distributions for 12 units in the original one- and three-litre compartments. Choose one with initial movement left and one right. Show where both finish.
+Starting at (12,0) gives concentrations 12 and zero. Starting at (0,12) gives zero and four. The initial flows reverse, yet both approach amounts (3,9). An impermeable barrier would invalidate that prediction.
+
+ls10|Two explanations for a slow enzyme
+A reaction can look slow because few sites are available or because reaching high occupancy takes more substrate. In the simple saturation equation, V is the limiting rate and K is the substrate level giving half of V. One point on a curve may fit several combinations. At S = 2, both V = 60 with K = 2 and V = 120 with K = 6 give a rate of 30.
+At S = 18 the first prediction is 60 × 18/20 = 54. The second is 120 × 18/24 = 90. The gap widens because the two ceilings differ. Looking at where two explanations diverge is often more informative than collecting many examples where they agree. K is a kinetic parameter. Its meaning depends on the assumptions behind the model.
+Two fictional rate curves fit the first row. Decide which explains the rest. Treat all units as arbitrary.
+Substrate level|Rate|2,4,6,10,18|120*u/(6+u)|60*u/(2+u)|30,48,60,75,90|12
+With V = 120 and K = 6, what substrate level gives a rate of 80?|12|Multiply through by 6 + S.|480 + 80S = 120S, so S = 12.
+What percentage of the limiting rate is reached at S = 3K?|75|Cancel K in the fraction.|3K/(K + 3K) = 3/4.
+Can a single point at half the height of a graph establish K if the true ceiling is unknown?|No, graph height may be an arbitrary display limit|Yes, the middle of any plot is K|Half the true limiting rate is required.
+Construct two curves passing through S = 4 and rate 20. Use ceilings 40 and 100. Predict their values at S = 16 and describe which observation would discriminate between them.
+Solve K = S(V/rate − 1). The K values are 4 and 16. At S = 16 the predicted rates are 32 and 50. The difference of 18 permits a more informative comparison.
+
+ls11|Why a small ATP pool can support much work
+Distinguish a stock from a flow. A cell can use the same molecular building blocks repeatedly. Imagine 60 ATP tokens present at noon. If the system consumes 24 and regenerates 24 each minute, a snapshot five minutes later still shows 60. Yet 120 conversion events have occurred. Counting tokens alone hides the rate at which they cycle.
+Now let regeneration fall to 18 while demand stays 24. Each minute removes six net tokens. After four minutes 36 remain. Dividing the starting stock by the net loss gives ten minutes to exhaustion. This projection assumes constant rates. Real demand and regeneration respond to changes in the cell long before the store reaches zero.
+Compare a ledger tracking a pool with one tracking cumulative consumption. Start with 60 units, use 24 and restore 18 per minute.
+Minutes|Pool remaining|0,1,3,5,8|60-6*u|24*u|60,54,42,30,12|9
+A pool of 80 falls to 50 in five minutes. Consumption is 12 per minute. Regeneration per minute?|6|Calculate the net decline first.|The decline is six per minute. Regeneration replaces the other six.
+At a steady rate of 24 conversions per minute, how many occur in 15 minutes?|360|A rate multiplied by duration gives a count.|24 × 15 = 360.
+Does equal ATP content in two cells imply equal turnover?|No, different balanced flows give the same stock|Yes, content measures consumption directly|A pool can be replenished as slowly or as rapidly as it is used.
+Draw two ten-minute histories with the same beginning and ending pool but different minimum levels. Give one reason why an endpoint measurement could miss a temporary shortage.
+Keep 60 throughout in the first case. In the second lose six per minute for five minutes and regain six per minute for five. The minimum is 30. A start and end measurement cannot recover that dip.
+
+ls12|Following carbon and oxygen separately
+The overall accounting equation for complete glucose oxidation is C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O. Count the atoms on each side. The reactants contain six carbons, twelve hydrogens and eighteen oxygens. The products contain six carbons, twelve hydrogens and twelve plus six oxygen atoms. This equation summarises many reactions. The coefficients alone cannot tell you the route taken by each individual atom.
+The electron transport chain transfers electrons to oxygen at its end. Carbon dioxide is released during other steps. Seeing equal coefficients for oxygen and carbon dioxide in this particular equation can tempt us to assume a direct conversion of inhaled oxygen into carbon dioxide. Tracking each element separately exposes the missing carbon source.
+Each glucose unit supplies six oxygen atoms internally and uses six O₂ molecules. Audit the total number of oxygen atoms on the input side.
+Glucose molecules|O atoms entering|1,2,3,4,6|18*u|12*u|18,36,54,72,108|5
+How many O₂ molecules are consumed for seven glucose molecules?|42|Count molecules rather than atoms.|6 × 7 = 42 molecules of oxygen.
+How many oxygen atoms occur in the carbon dioxide produced from four glucose molecules?|48|Each carbon dioxide carries two oxygen atoms.|4 × 6 × 2 = 48.
+Can a balanced equation reveal the order of the intermediate reactions?|No, it summarises an overall balance|Yes, the left-to-right order gives every step|Many intermediate routes can share the same overall inputs and outputs.
+Draw two parallel diagrams. Track carbon from glucose to carbon dioxide in one. Track electrons through carriers to oxygen in the other. Add the proton gradient and ATP synthase where they belong.
+Carbon leaves fuel fragments during oxidation. Carriers deliver electrons to the membrane chain. Energy released drives proton pumping. Oxygen receives electrons at the end and contributes to water formation. Proton return through ATP synthase drives ATP production. Carbon never needs to pass through the turbine.
+
+ls13|What base counts can tell you
+In double-stranded DNA each A on either strand has a T opposite it. Counting both strands together therefore gives equal numbers of A and T. The same holds for G and C. These equalities need not hold on one strand considered separately. A total of 100 base pairs means 200 individual bases.
+Suppose 30% of all bases are A. Another 30% must be T. This leaves 40% for G and C together, hence 20% each. In 100 pairs there are 60 A, 60 T, 40 G and 40 C. No counting argument recovers their original order. Many different arrangements share the same inventory.
+A display records the percentage of C in complete double-stranded segments. One rule shares the remainder equally after accounting for A and T. The other forgets T.
+A percentage|C percentage|5,10,20,30,40|50-u|(100-u)/2|45,40,30,20,10|35
+In 150 pairs, 20% of all bases are A. How many T bases are there?|60|Convert pairs to bases.|There are 300 bases. T equals A, so 0.20 × 300 = 60.
+If C makes up 18% of the total, what percentage is A?|32|Reserve an equal share for G.|100 − 36 = 64. Divide the balance equally to get 32.
+Must a single strand have equal counts of A and T?|No, its partner supplies complementary bases|Yes, every individual strand is balanced|The counting rule follows from considering both strands together.
+A report gives 34% A, 32% T, 17% C and 17% G as exact counts for an intact standard double strand. Identify the inconsistency and propose two ways to interpret the report without inventing an order.
+A and T differ, although the percentages sum to 100. The report could describe one strand or contain measurement error. If C and G are exact and pairing is standard, the corrected full-strand proportions would be 33% A and 33% T.
+
+ls14|From a message count to a product count
+The amount of messenger RNA present is only one part of protein production. Each message can be read multiple times. Proteins also disappear through turnover. A high message count can coexist with a low protein count if production per message is low or removal is rapid.
+Imagine ten messages, each producing two protein units per interval. At the start of an interval there are 50 protein units and one fifth of those are removed. Twenty arrive and ten disappear, leaving 60. At a steady state additions equal removals. Solve 20 = 0.2P to get P = 100. The same steady level could come from ten arriving and ten percent being removed each interval.
+Each message supplies two units per interval. One fifth of existing protein disappears. The table shows steady levels. Distinguish steady stock from new production.
+Messages|Protein stock|1,2,4,6,10|10*u|2*u|10,20,40,60,100|7
+Start with 80 units and five messages. What is the next stock?|74|Remove one fifth of the original stock before adding ten.|80 − 16 + 10 = 74.
+Production is 15 units per interval and 25% of existing stock disappears. Steady stock?|60|At balance removal equals production.|0.25P = 15, so P = 60.
+Does a larger protein stock prove that more messages were present?|No, slower removal can raise stock|Yes, only message count matters|The same input can maintain different stocks at different removal rates.
+Compare two systems starting with zero protein. One adds 20 and removes 20% of the old stock. The other adds 10 and removes 10%. Calculate three steps. What single measurement would hide their difference?
+The sequences begin 20, 36, 48.8 and 10, 19, 27.1. Both tend to 100. The eventual level alone hides the different speeds and maintenance costs.
+
+ls15|One chromosome, two copies
+During replication a chromosome acquires a second DNA copy. While the copies remain joined they are called sister chromatids. During separation each becomes a chromosome in its own right. A chromosome count must therefore name the stage and whether it describes one cell or both daughters together.
+Start with four single-copy chromosomes. After copying there are still four duplicated chromosomes but eight DNA molecules. During separation the undivided cell briefly contains eight daughter chromosomes. After the cell divides there are four in each daughter. The total DNA across both daughters is double the amount before copying. The amount per daughter returns to the starting level.
+A diagram labels the total number of DNA molecules across both daughters after one ordinary division. Compare that count with the count for a single daughter.
+Original chromosomes|Combined DNA molecules|2,4,6,8,12|2*u|u|4,8,12,16,24|10
+A cell has 12 duplicated chromosomes before separation. How many sister chromatids are present?|24|Count two per duplicated chromosome.|12 × 2 = 24.
+After correct separation and division how many chromosomes are in each daughter?|12|Divide the separated total between two cells.|Twenty-four separated chromosomes split into two sets of twelve.
+Does a doubled DNA amount always mean that division has finished?|No, copying precedes separation|Yes, the chromosome count must already have doubled|A single cell can contain duplicated chromosomes.
+Draw the four stages for a cell with three original chromosomes. Label cells, chromosomes per cell and total DNA molecules. Identify the stage at which a report of six chromosomes could be accurate.
+Before copying there are three DNA molecules. After copying there are six in three joined pairs. Once separated there are six chromosomes in one cell. The two daughters then have three each. Six can also describe their combined count.
+
+ls16|Updating probabilities after new information
+Suppose each parent has one A and one a. The four equally likely outcomes are AA, Aa, aA and aa. In the simple model only aa shows a particular trait. The chance of carrying exactly one a is initially two out of four. Now learn that an individual does not show the trait. Exclude aa. Three outcomes remain and two carry one a. The conditional probability rises to two thirds.
+The new information changes the denominator. It does not change the alleles. This distinction is easily missed when a chart combines the whole population with a selected subgroup. The model assumes full expression of the trait in aa and equal transmission probabilities.
+For theoretical groups of unaffected individuals, the report lists expected carriers. Test a conditional calculation against carrying over the original one-half fraction.
+Unaffected group|Expected carriers|3,6,12,30,60|2*u/3|u/2|2,4,8,20,40|90
+Out of 120 total outcomes before selection, how many are expected to be unaffected?|90|Keep three of four possibilities.|120 × 3/4 = 90.
+Two independent outcomes each have a 25% chance of aa. What is the percentage chance of at least one aa?|43.75|Start with neither.|100 × (1 − 0.75²) = 43.75%.
+After excluding aa, should Aa and aA be counted as one equally likely entry alongside AA?|No, they are two distinct routes|Yes, because their displayed genotype is the same|Combining labels requires adding their probabilities.
+Draw a probability tree for the four outcomes. Repeat the calculation when the observation rules out AA instead of aa. Explain why the two carrier fractions happen to agree.
+Removing either homozygous outcome leaves the same two carrier routes among three possibilities. Both conditional fractions equal two thirds. The remaining noncarrier differs in the two groups.
+
+ls17|A changing population or a changing sample?
+Imagine an island with two habitats. In the rocky area 80% of birds have a particular visible feature. In the woodland 20% do. Those proportions stay constant. A survey team spends more time on the rocks one year. Its overall percentage rises even though neither local population changed.
+If 30 of 100 observations come from the rocky area, expect 24 birds with the feature there. The other 70 observations contribute 14. The combined expected frequency is 38%. Weighting both habitats equally would instead give 50%. The choice of sampling weights determines which question the combined figure answers.
+Audit a series of surveys with varying proportions from the rocky area. Compare habitat weighting with the fixed equal-habitat average.
+Rocky observations (%)|Expected feature (%)|0,25,50,75,100|20+0.6*u|50+0*u|20,35,50,65,80|40
+With 60% of observations from the rocks, what is the expected overall percentage?|56|Add the weighted local percentages.|0.6 × 80 + 0.4 × 20 = 56.
+A survey finds an expected combined frequency of 68%. What percentage came from the rocks?|80|Solve the mixture equation backwards.|(68 − 20)/0.6 = 80.
+Does an increasing combined frequency prove a change within either habitat?|No, the sampling weights could change|Yes, at least one local percentage must rise|The group mix can move the combined fraction even when each local percentage is fixed.
+Write two competing accounts of a rise from 35% to 65%. In one, change only survey coverage. In the other, keep the mix equal and change local frequencies. Name the records needed to discriminate.
+Changing rocky coverage from 25% to 75% fits the first explanation. Equal coverage with local percentages 50 and 20, then 80 and 50, fits the second. Retain the counts and feature frequencies separately for each habitat.
+
+ls18|When a larger lining stops helping
+An intestinal lining can have a large exposed area because its surface folds. Material moving through an organ must then pass through further stages. If transport away from the lining is slower than uptake, increasing the exposed area alone cannot increase sustained throughput. A queue can temporarily hide the imbalance.
+Suppose every area unit admits four units per minute. Downstream transport carries at most 30. At area five, uptake capacity is 20 and the downstream stage has room. At area ten, uptake capacity is 40, yet only 30 can leave each minute. In steady operation without storage the lower capacity sets throughput. This simple model deliberately separates two tissue functions.
+Compare an unlimited downstream model with a system capped at 30. Use the measured output to identify the limiting stage in each row.
+Area units|Output per minute|2,4,6,8,10|np.minimum(4*u,30)|4*u|8,16,24,30,30|12
+What area exactly matches a downstream capacity of 30?|7.5|Equate the two capacities.|4A = 30 gives 7.5 area units.
+At area 10 the downstream limit increases to 36. New output?|36|Choose the smaller capacity.|The two capacities are 40 and 36. Output is 36.
+Does a flat output curve prove there was no increase in area?|No, another stage can limit flow|Yes, more area always means more output|Increasing capacity at a stage with spare capacity need not change total flow.
+Draw a three-stage system representing delivery, uptake and removal with capacities 45, 28 and 32. Compare adding ten units to each stage separately. Explain the result in terms of tissue cooperation.
+Baseline is 28. Improving delivery or removal alone leaves 28. Improving uptake raises output to 32, where removal becomes limiting. The limiting function can shift after an improvement.
+
+ls19|Voltage as a difference between two readings
+Voltage is always measured between two points. Assigning zero to the outside of a membrane is convenient, yet the same physical difference can be written using many pairs of readings. A common shift of both readings cancels. An error on one side alone survives subtraction.
+Imagine an inside reading of 30 mV and an outside reading of 100 mV. The membrane potential is −70 mV. A common reference shift adds 20 mV to both readings. The new difference is 50 − 120 = −70 mV. If only the inside channel shifts, the apparent difference becomes −50 mV. The recording can change even when the underlying membrane has not.
+Both channels acquire the same offset. A faulty spreadsheet updates only the inside reading. Compare its output with correct subtraction.
+Common offset (mV)|Membrane voltage (mV)|-20,-10,0,10,20|-70+0*u|-70+u|-70,-70,-70,-70,-70|15
+Inside reads −15 mV and outside +40 mV. Difference in mV?|-55|Keep the sign of the outside reading.|−15 − 40 = −55.
+The membrane voltage changes from −70 to −48 mV. Signed change in mV?|22|Subtract the initial value.|−48 − (−70) = +22.
+Can a membrane become less negative while remaining negative?|Yes, for example from −70 to −60 mV|No, every increase crosses zero|The direction of change and the final sign are separate.
+Sketch a membrane as a capacitor with a conducting path in parallel. Compare a change in the common reference with a real change in stored charge at constant capacitance.
+For a capacitor Q = CV. A common reference change leaves V and therefore Q unchanged. A change in the charge difference changes V. The conducting path allows current, while changing the reference alone supplies none.
+
+ls20|A fading signal and a persistent memory
+Imagine two instruments observing different features of a response. One measures a circulating signal that fades rapidly. Another tracks a longer-lived population of memory cells. Even if both start at an index of 100, their subsequent readings can be very different. A low value on one instrument cannot establish that the other has reached zero.
+In a fictional model the signal halves every two time units and the memory index every ten. At time four, the signal has passed through two halvings and reaches 25. The slower quantity retains 100 × 0.5 raised to 0.4, about 75.8. The values are relative indices with different meanings. Their numerical ratio is not a measure of protection.
+An archived plot has lost its label. Identify the curve by distinguishing the two illustrative half-times. These are mathematical examples with no clinical calibration.
+Time units|Relative index|0,2,4,6,8|100*0.5**(u/2)|100*0.5**(u/10)|100,50,25,12.5,6.25|10
+At time 20 what is the slower index?|25|Count ten-unit intervals.|Two halvings leave 25.
+A separate signal starts at 160 and reaches 20 after 12 time units. Half-time?|4|Count the halvings before dividing.|160 to 80 to 40 to 20 takes three halvings. Twelve divided by three is four.
+Does a low reading on the fast curve establish loss of all immune memory?|No, the measurements describe distinct components|Yes, the two curves must move together|Different persistence rates make one signal an incomplete proxy.
+Draw both curves on ordinary axes and then on a logarithmic vertical scale. Explain why the curves look different even though the underlying numbers have not changed.
+Equal time steps multiply each signal by a constant. Taking logarithms turns that factor into a constant vertical step, so both log plots are straight. The faster process has a steeper downward slope.
+
+ls21|Sensitivity and capacity
+A hormone can circulate widely while producing different responses in different tissues. One reason is the number of available receptors. A second is how occupancy changes with concentration. Keep the fraction occupied separate from the number occupied. If 25% of 80 sites are occupied, the total is 20. The same fraction of 200 sites gives 50.
+Use the fraction S/(K + S) with K = 4. At S = 4 half the sites are occupied. Doubling the site count doubles the number occupied at every concentration in this model. Halving K instead moves the halfway point but leaves the maximum site count unchanged. Downstream signalling can change the eventual response again.
+Two tissues give 40 occupied sites at signal 4. One has 80 sites and K = 4. The other has 120 sites and K = 8. Identify which tissue produced the full series.
+Signal level|Occupied sites|0,2,4,8,16|80*u/(4+u)|120*u/(8+u)|0,26.66667,40,53.33333,64|12
+With 120 sites and K = 8, how many are occupied at signal 16?|80|Calculate the fraction first.|16/24 × 120 = 80.
+With 80 sites and K = 4, what signal occupies 60 sites?|12|Solve 60 = 80S/(4 + S).|240 + 60S = 80S. Divide by 20 to get 12.
+Is the external signal sufficient to predict the final cellular response?|No, receptor and downstream properties also matter|Yes, a common signal fixes the output|Different receptor numbers and internal pathways can produce different effects.
+Compare occupancy fractions and occupied counts at signal 4 and 16 for both tissues. Sketch what happens if downstream output stops increasing after 50 occupied sites.
+At 4 the fractions are one half and one third, both giving 40. At 16 the fractions are 0.8 and two thirds, giving 64 and 80. A downstream cap of 50 hides the difference at the larger input.
+
+ls22|Repair backlog and recovery
+Suppose each period adds six abstract damage units. One model removes four units per period. Another removes 20% of the burden present at the start. At a starting value of 20 both remove four. A single observation therefore cannot tell the mechanisms apart.
+After one step the burden is 22. Fixed removal leaves 24 at the next step. Proportional removal takes away 4.4 and leaves 23.6. A small difference compounds. In the proportional model a burden of 30 triggers removal of six, exactly balancing new arrivals. Fixed removal stays below arrivals forever. Neither bookkeeping rule represents a biological clock.
+The recorded value is the next period’s burden for several different starting states. Compare the two removal rules with identical incoming damage.
+Starting burden|Next burden|10,15,20,25,30|0.8*u+6|u+2|14,18,22,26,30|40
+With proportional removal of 25% and six new units, what burden is steady?|24|Set removal equal to arrival.|0.25B = 6, giving B = 24.
+Starting at 50 with 20% removal and six arrivals, what remains after two periods?|42.8|Use the updated value in step two.|First 46, then 0.8 × 46 + 6 = 42.8.
+Can identical first steps establish identical long-term outcomes?|No, future removal may depend on the state|Yes, two matching points determine any mechanism|The two rules agree at 20 but predict different changes at 40.
+Compare the two rules over ten periods from 20 and again from 40. Explain why extrapolating one straight line to individual lifespan would be unjustified.
+Fixed removal adds two each time. The proportional rule gives 30 + (start − 30) × 0.8 raised to the number of steps. Both proportional trajectories approach 30 from different directions. The toy units have no validated link to survival.
+
+ls23|Two pumps and a temporary reservoir
+The right and left sides of the heart form a series circuit. A small reservoir between pumps can absorb a brief mismatch. If one side sends 5.2 litres per minute and the other removes 5.0, the intervening volume increases by 0.2 litre per minute. The difference looks small next to the total flow. Accumulated over 30 seconds it is 100 mL.
+A sustained mismatch cannot continue indefinitely in a bounded system. Filling, pressure and pump performance interact. The constant-rate calculation is useful over a short hypothetical interval. Using it to predict an actual person’s condition over hours would ignore the very feedback that regulates the circuit.
+In a mechanical analogue two pumps differ by 0.2 L/min. One observer uses minutes correctly. Another treats the displayed seconds as minutes.
+Elapsed seconds|Accumulated mL|0,6,12,24,30|200*u/60|200*u|0,20,40,80,100|45
+Inflow 4.8 and outflow 5.1 L/min. Signed change in mL after 20 seconds?|-100|Calculate inflow minus outflow.|−0.3 L/min times one third of a minute gives −100 mL.
+At 75 beats per minute what stroke volume in mL gives 6 L/min?|80|Convert litres to millilitres first.|6,000/75 = 80 mL per beat.
+Can the two pumps have different instantaneous flows yet match over a minute?|Yes, transient storage can absorb differences|No, every instant must match|The integral of the difference determines the final stored volume.
+Plot 30 seconds of excess inflow at 0.2 L/min followed by 15 seconds of excess outflow at 0.4 L/min. Mark maximum accumulation and final change.
+The first segment reaches +100 mL. The second removes 100 mL. The stored amount returns to its starting point. Equal endpoints conceal the intermediate peak.
+
+ls24|When the same minute volume gives different exchange
+A breath moves air through conducting passages before reaching exchange surfaces. In the simple fixed dead-space model, effective fresh volume per breath is tidal volume minus dead space. Multiplying by frequency converts this to fresh volume per minute. If total ventilation is held fixed, the dead-space cost is paid separately for every breath.
+At 8 L/min and 10 breaths per minute, each breath is 0.8 L. With 0.15 L dead space this gives 6.5 L/min fresh air. At 20 breaths per minute each breath is 0.4 L, leaving 5 L/min fresh air. The two patterns have the same total movement. The exchange region receives different amounts.
+Two reports describe the same fixed 8 L/min. Determine which accounts for conducting passages.
+Breaths per minute|Fresh L/min|8,10,16,20,30|8-0.15*u|8+0*u|6.8,6.5,5.6,5,3.5|24
+At 20 breaths per minute and 0.15 L dead space, what total ventilation gives 6 L/min fresh air?|9|Add back the repeated dead-space cost.|20 × 0.15 + 6 = 9 L/min.
+At 12 breaths per minute total movement is 7.2 L/min and effective movement is 5.4. Dead space per breath in mL?|150|Divide the missing volume by frequency.|1.8 L divided by 12 is 0.15 L or 150 mL.
+Can this equation be extrapolated to predict negative fresh airflow for tiny breaths?|No, the idealisation fails at that boundary|Yes, negative fresh air is an ordinary prediction|A breath smaller than the assumed dead space violates the simple replacement picture.
+Compare patterns of 12 × 0.5 L and 20 × 0.3 L for dead spaces of 0.10 and 0.15 L. Explain which inputs matter to oxygen uptake beyond this calculation.
+The first pattern delivers 4.8 and 4.2 L/min. The second delivers 4 and 3. Exchange also depends on gas gradients, the exchange barrier and blood flow. This is a model comparison, not a breathing prescription.
+
+ls25|Two losses in series
+Food molecules can be broken down without all products crossing the lining. To keep the accounting simple, follow 100 labelled carbon units through the two stages. If digestion makes 80% accessible and absorption transfers 75% of the accessible material, 80 units reach stage two and 60 cross. Twenty were never accessible and another twenty remained after the second stage.
+A common error subtracts 20% and 25% from the original amount. That gives 55 because it charges the second loss against material that never reached the second stage. The correct combined fraction is the product of successive fractions. Tracking labelled units avoids a separate complication from water added during molecular breakdown.
+The first stage always releases 80 units. Vary the percentage absorbed in stage two and compare successive fractions with subtracting percentage losses from the same base.
+Absorption (%)|Units transferred|25,40,50,75,100|0.8*u|u-20|20,32,40,60,80|90
+With 200 starting units, 60% accessible and 80% of those absorbed, how many cross?|96|Apply the two fractions in order.|200 × 0.6 × 0.8 = 96.
+If 54 of 100 units cross and 90 were accessible, what percentage of accessible units crossed?|60|Use the second-stage input as denominator.|54/90 × 100 = 60%.
+Does a low final output locate the failing stage uniquely?|No, different stage efficiencies can give the same product|Yes, absorption must be the cause|A measurement between stages is needed to separate their contributions.
+Draw two ledgers that each transfer 60 of 100 units. Use different efficiencies and show where the other 40 units remain. Explain which additional observation distinguishes them.
+At 80% then 75%, the losses are 20 and 20. At 60% then 100%, losses are 40 and zero. Measuring accessible material before transfer distinguishes the two.
+
+ls26|A return pathway with limited capacity
+A filtered amount enters a tubule. In a simple model the return pathway can take back at most 60 units per interval. Below this capacity everything returns. Above it the excess leaves. Mathematically the amount returned is the smaller of the filtered amount and 60. Excretion equals filtered minus returned, assuming no secretion.
+At a filtered load of 45, returning 45 leaves zero. At 90, returning 60 leaves 30. A fixed percentage return could fit one measurement and still fail elsewhere. The sharp corner in this example is a simplification. Different working units can reach their limits at different loads.
+A competing model always returns 75% of the filtered material. Look for an input where both models predict the same excretion and another where they diverge.
+Filtered load|Excreted units|20,40,60,80,100|np.maximum(u-60,0)|0.25*u|0,0,0,20,40|120
+At filtered load 95 with capacity 60 and an additional five units secreted downstream, what leaves?|40|Include secretion after return.|95 − 60 + 5 = 40.
+At load 80 and excretion 12 with no secretion, how many units returned?|68|Rearrange the mass balance.|80 − 12 = 68. This observation would challenge a limit of 60.
+Does zero excretion imply zero filtration?|No, all filtered material could return|Yes, the filter must be closed|The final measurement is a net flow.
+Draw the filtered, returned and excreted lines on one set of axes. Move capacity from 60 to 75. State what changes at loads 40 and 100.
+Filtered input is unchanged. At 40 all still returns. At 100 the returned amount rises from 60 to 75 and excretion falls from 40 to 25. Check that returned plus excreted equals filtered throughout.
+
+ls27|The weight of the lever itself
+The forearm has weight as well as the object in the hand. Torque is force times perpendicular distance to the joint. Imagine a horizontal lever with a 20 N load 30 cm from the elbow and a 15 N forearm whose centre of mass lies 12 cm from it. Both forces turn the joint in the same direction.
+The total turning effect is 20 × 30 + 15 × 12 = 780 N cm. A balancing tendon with an effective moment arm of 4 cm needs 195 N. If you omitted the forearm you would predict 150 N. The difference of 45 N persists even with an empty hand. The effective arm can also change with joint angle.
+A mechanical model varies the hand load while retaining the same distances. Decide whether its output includes the weight of the arm.
+Hand force (N)|Tendon force (N)|0,5,10,20,30|(30*u+180)/4|30*u/4|45,82.5,120,195,270|15
+At the original 780 N cm torque, what force is needed if the effective arm falls to 3 cm?|260|Preserve torque.|780/3 = 260 N.
+With a 10 N load 20 cm away and the same forearm torque, what tendon force balances a 4 cm moment arm?|95|Add load and forearm torques.|(200 + 180)/4 = 95 N.
+Does zero net torque mean no internal force?|No, opposing turning effects can cancel|Yes, every force must vanish|A static balance can involve large forces on both sides.
+Draw a free-body diagram including the joint reaction. Assume all forces vertical, tendon upward, other weights downward. Infer the joint force for the original loaded case and state the simplifications.
+The tendon pulls upward with 195 N while weights total 35 N downward. A downward joint reaction of 160 N balances translation. It has zero torque about the pivot. Actual geometry involves angled forces and several muscles.
+
+ls28|Feedback with a delay
+An immediate controller subtracts a fraction g of the current error on each step. A delayed controller instead uses the previous reading. If error was large a moment ago, the controller can still be applying a large correction after the target has been reached. This is one mechanism behind oscillation.
+Set g = 1 and initialise both previous and current errors at 10. The next error is 10 − 10 = 0. One step later the controller still uses 10 and drives the error to −10. The following correction uses zero so error stays −10. An immediate controller would have stopped at zero. These dimensionless examples teach timing, without representing any particular hormone concentration.
+The recorded error for steps zero to four is shown below. The delayed rule produces the repeating pattern 10, 0, −10, −10, 0, 10. The rival corrects the current error in one step.
+Step|Error|0,1,2,3,4|delayed(u)|np.where(u==0,10,0)|10,0,-10,-10,0|5
+Previous error 8, current error 3 and delayed gain 0.5. Next error?|-1|Subtract half of the previous reading.|3 − 0.5 × 8 = −1.
+With the same inputs and immediate gain 0.5, next error?|1.5|Use the current reading instead.|3 − 0.5 × 3 = 1.5.
+Does a negative feedback sign guarantee that error always shrinks?|No, gain and timing both matter|Yes, opposing action ensures convergence|A correction based on stale information can push past the target.
+Build a table with previous error, current error, applied correction and new error for eight steps at gain 0.5. Start with both errors at 10. Compare immediate feedback and explain each sign reversal.
+The delayed sequence after the initial state is 5, 0, −2.5, −2.5, −1.25, 0, 0.625, 0.625. Immediate correction simply halves the positive error at each step. The table shows which earlier value drives each overshoot.
+
+ls29|Counting spikes in a simple model
+A threshold model adds input to a running total. On reaching threshold it emits an event and resets. The output depends on how reset is handled. A hard reset sets the total to zero. A subtractive reset removes only the threshold amount and preserves any excess. These simplifications can produce different spike counts even with identical inputs.
+Take a threshold of ten and add six units every step. After two steps the total is twelve. Hard reset discards the extra two. Subtractive reset keeps two. Over five steps both produce an event on steps two and four. The difference becomes visible at step five when the subtractive version reaches ten again. This is a bookkeeping analogy for a neuron. A biological spike includes ion channel changes and a recovery period.
+Compare the cumulative number of events under the two reset rules. Both start at zero without leakage.
+Steps|Cumulative events|1,2,4,5,10|np.floor(6*u/10)|np.floor(u/2)|0,1,2,3,6|15
+With subtractive reset, what total remains after seven inputs of six?|2|Remove complete groups of ten.|42 − 4 × 10 = 2.
+With hard reset, how many events occur in eleven steps?|5|Count the even steps.|The events are at 2, 4, 6, 8 and 10.
+Can output frequency depend on a modelling convention even at fixed input?|Yes, reset controls what is carried forward|No, threshold alone fixes output|The threshold is identical but the retained excess differs.
+Draw both totals immediately after each of ten inputs. Mark spike times. Then use an input of five and explain why it becomes impossible to tell the two rules apart.
+Hard reset alternates six and zero. Subtractive reset cycles through 6, 2, 8, 4, 0. With five per step every threshold crossing is exact. Neither rule has excess to discard.
+
+ls30|Three messages arriving in sequence
+A response that halves every four milliseconds retains half its size after four and a quarter after eight. When a new message arrives, add its contribution to what remains. Keep track of the age of each individual contribution. An earlier input has had more time to fade.
+Suppose identical inputs each contribute eight units at times zero, four and eight. Just after the third, the contributions are two, four and eight, giving fourteen. A shortcut that keeps only the last two gives twelve. Another method updates a running total. Start at eight, halve and add eight to get twelve, then halve and add eight to get fourteen. The two correct routes agree.
+Repeat with a constant interval u between messages. Compare full history with the shortcut that drops the oldest message.
+Interval (ms)|Peak after third input|0,2,4,8,12|8*(1+0.5**(u/4)+0.5**(u/2))|8*(1+0.5**(u/4))|24,17.656854,14,10.5,9.125|16
+A fourth identical message follows four milliseconds after a peak of fourteen. New peak?|15|Halve and then add.|14/2 + 8 = 15.
+With intervals of four milliseconds, what steady peak solves P = P/2 + 8?|16|Move half the peak to the left.|P/2 = 8, so P = 16.
+Would adding three identical signals always give exactly three times one peak?|No, earlier contributions can decay|Yes, timing never affects the sum|All three retain their full size only when simultaneous in this model.
+Compare four inputs arriving four milliseconds apart with two simultaneous pairs separated by twelve milliseconds. Draw the response just before and after each arrival. Which crosses a threshold of 16?
+The spaced peaks are 8, 12, 14 and 15. The paired peaks are 16 and 18 because two units of the first pair remain. Defining crossing as reaching or exceeding 16 matters.
+
+ls31|Two meanings of contrast
+When a small target appears on a uniform background, Weber contrast divides target minus background by the background. For alternating light and dark bars, Michelson contrast divides the difference between maximum and minimum by their sum. These definitions answer different visual questions and should be identified before comparing numbers.
+Take a bright bar of 90 units and a dark bar of 30. Relative to the dark bar the rise is 60/30 = 200%. Michelson contrast is 60/120 = 50%. Both calculations describe exactly the same brightness pair. Multiplying both brightnesses by the same positive factor preserves either ratio. Adding the same stray light to both changes the denominators.
+A display fixes its dark value at 20 and varies its bright value. Match the reported percentage to the correct contrast definition.
+Bright level|Contrast (%)|20,30,40,60,100|100*(u-20)/(u+20)|100*(u-20)/20|0,20,33.333333,50,66.666667|80
+Bright 70, dark 30. Michelson contrast in percent?|40|Use the sum below the line.|100 × 40/100 = 40%.
+Add 50 units of stray light to both. New Michelson contrast in percent?|20|The difference stays fixed.|Levels 120 and 80 give 100 × 40/200 = 20%.
+Does doubling both values have the same effect as adding a fixed brightness to both?|No, scaling cancels in the ratio|Yes, either change preserves contrast|Addition changes the denominator without changing the difference.
+Sketch two striped panels with levels 10 and 30, then 110 and 130. Calculate both definitions. Explain why numerical contrast alone cannot fully predict what a person will see.
+The Weber contrasts are 200% and about 18.18%. Michelson contrasts are 50% and about 8.33%. The same difference of 20 has different relative significance. Adaptation, viewing conditions and spatial pattern also influence perception.
+
+ls32|Finding a hidden processing delay
+A measured response contains travel time and additional delays. If a signal moves at constant speed v along total path L, travel time is L/v seconds. Convert to milliseconds by multiplying by 1,000. Add a fixed time for everything else. Plotting latency against distance gives a slope of 1,000/v and an intercept equal to the fixed delay.
+Suppose a one-metre route takes 32 ms and a two-metre route 52 ms. The extra metre takes 20 ms. Speed is therefore 1/0.020 = 50 m/s. Subtract the travel time for the first metre from 32 to obtain a 12 ms remainder. Dividing the first distance by the whole observed time would underestimate the conduction speed.
+Compare an ideal route with a fixed delay against one that attributes every millisecond to travel. These distances refer to total path length.
+Distance (m)|Latency (ms)|0.5,1,1.5,2,3|20*u+12|20*u|22,32,42,52,72|2.5
+Travel increases by 15 ms for an extra 0.75 m. Speed in m/s?|50|Convert milliseconds into seconds.|0.75/0.015 = 50 m/s.
+A two-metre path at 40 m/s takes 68 ms overall. Fixed delay in ms?|18|Subtract the travel contribution.|68 − 1,000 × 2/40 = 18.
+Can a single total latency determine both speed and fixed delay?|No, one equation leaves two unknowns|Yes, divide distance by total time|Many pairs of speeds and delays reproduce the same total.
+Construct two systems with total latency 50 ms over two metres using speeds of 50 and 80 m/s. Predict their latencies over four metres. Describe the assumption required for the comparison.
+The fixed delays are 10 and 25 ms. Four metres gives 90 and 75 ms. The inference requires speed and other delays to remain constant when the route changes.
+
+ls33|Can you recognise it or explain it?
+A test can supply much of the information needed to answer it. A two-choice question can be answered correctly by guessing half the time on average. Free recall supplies fewer cues. A difference between the two scores may reflect retrieval difficulty, item design or guessing. It does not by itself identify a failing memory mechanism.
+Consider a deliberately simple model. A learner knows a fraction k of answers with certainty. For the other items the learner guesses uniformly from two choices. Expected accuracy is k + (1 − k)/2. At 80% observed accuracy the implied known fraction is 60% under these assumptions. Partial knowledge, misleading options and a small sample can all invalidate the estimate.
+Compare a two-choice quiz with a strict recall exercise that gives no credit for guesses. Use theoretical averages over many items.
+Known fraction (%)|Expected score (%)|0,20,40,60,100|50+u/2|u|50,60,70,80,100|70
+A learner knows 60% and guesses the rest among four choices. Expected percentage correct?|70|Only a quarter of guesses score.|60 + 40/4 = 70%.
+On a two-choice quiz the expected score is 90%. Implied known percentage under this model?|80|Solve the equation backwards.|90 = 50 + k/2 with k in percent, giving 80.
+Does a high recognition score prove that a concept can be applied in a new setting?|No, transfer needs its own task|Yes, recognising the term establishes transfer|Choosing a familiar description and generating an explanation require different evidence.
+After a day, explain the circulation loop and feedback delay from memory. Then revisit the diagrams and score missing links, wrong directions and correct details separately. Write one new question that removes a cue.
+For circulation include right heart, lungs, left heart and body in sequence. For delay identify which earlier measurement drives the correction. A question such as “Why might error grow after reaching the target?” removes the cue about stale measurements.
+
+ls34|Where did the extra oxygen go?
+Build a ledger for an imaginary cyclist. Cardiac output equals heart rate times stroke volume. Convert millilitres per beat to litres before multiplying by oxygen extracted per litre. Delivery uses arterial content. Consumption uses arterial minus mixed venous content. Blood returning to the heart still contains oxygen. Counting delivery as consumption silently assumes it contains none.
+At 100 beats per minute and 100 mL per beat, flow is 10 L/min. If arterial content is 190 mL/L and returning content is 110, each litre supplies 80 mL to tissues. Delivery is 1,900 mL/min, return is 1,100 and consumption is 800. The last two must add to delivery. This is a steady-state illustration using invented numbers.
+A chart labels a series as oxygen use. Arterial content stays 190 and returning content stays 110. Test whether the chart actually shows delivery.
+Blood flow (L/min)|Oxygen (mL/min)|4,5,8,10,12|80*u|190*u|320,400,640,800,960|15
+At 120 beats per minute and 90 mL per beat, what is output in litres per minute?|10.8|Convert stroke volume to litres.|120 × 0.09 = 10.8 L/min.
+At 12 L/min and oxygen use of 1,200 mL/min, arterial content is 190. Returning content in mL/L?|90|Divide use by flow to get extraction.|190 − 1,200/12 = 90 mL/L.
+Can a higher oxygen use be explained solely by greater extraction at unchanged flow?|Yes, within available oxygen content|No, flow must always rise|The product rises when either positive factor rises and the other stays constant.
+Prepare a one-page comparison of a level ride and a climb. Use 5 L/min with extraction 50 and 10 L/min with extraction 100. Separate the effect of flow alone, extraction alone and the interaction. Draw the complete route from air to ATP and back to the lungs.
+Use rises from 250 to 1,000 mL/min. Holding the other variable at baseline, each change adds 250. Their interaction adds another 250. Include alveolar exchange, haemoglobin, circulation, muscle diffusion, electron transfer and carbon dioxide return. The arithmetic alone cannot locate a limiting organ.

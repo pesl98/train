@@ -101,3 +101,22 @@ work independently of those browser copies.
 
 Run `node shared/markets/test.js` to check pricing, implied volatility, Greeks, matched positions,
 risk cancellation and reproducible paths. The lab ships with the existing shared assets.
+
+## Expanded weekly workshops
+
+Finance and Life Sciences each use three sessions per week. The second compares two
+explanations against a constructed dataset. The third includes an independent investigation,
+an oral explanation with a worked comparison and delayed recall after one, three and seven weeks.
+Timing is a study plan, not measured completion time. Written work is self-assessed.
+
+Open the expanded edition from the course map. Its new filenames avoid collisions with
+JupyterLite's saved copies. Earlier written notes stay in those copies. On the same browser
+and site the notebook IDs and original question numbers are unchanged, so previous answers
+still count. A completed week may reopen because its new problems remain unanswered.
+
+The shared generator is `learn/tools/units/workshop.py`. Each blank-line-separated case in
+`finance_cases.txt` and `life_cases.txt` contains an ID and title, two teaching passages,
+an audit brief, model data, two calculations, a conceptual check, an assignment and a worked
+response. Model expressions are trusted repository code executed at build time and in the
+notebook. Keep them under the same review as Python files. The generator verifies each
+model against its five observations. `explain.txt` supplies the oral prompts and responses.

@@ -40,7 +40,7 @@ function setup(){
   cancelAnimationFrame(frame);
   defs=current(w,p);
   $('h1').textContent=defs[1];$('#week').textContent='Quantitative Finance   /   Week '+pad(w);
-  $('#lesson').href='../../learn/notebooks/notebooks/index.html?path=finance/qf'+pad(w)+'.ipynb';
+  $('#lesson').href='../../learn/notebooks/notebooks/index.html?path=finance/qf'+pad(w)+'-expanded.ipynb';
   $('#mobile').value=w;
   document.querySelectorAll('nav button').forEach(b=>{b.classList.toggle('active',+b.dataset.week===w);b.setAttribute('aria-pressed',+b.dataset.week===w)});
   $('#method').textContent=defs[7];

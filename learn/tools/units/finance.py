@@ -1,5 +1,6 @@
 """Ten self-contained notebooks. All prices and paths are synthetic."""
 from nbkit import Book
+from workshop import introduction, workshop
 
 MIT = 'https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/'
 OIC = 'https://www.optionseducation.org/strategies/all-strategies/cash-secured-put'
@@ -8,7 +9,7 @@ OIC = 'https://www.optionseducation.org/strategies/all-strategies/cash-secured-p
 def week(n, title, question, start, theory, quick, mistake, prediction, experiment,
          reflection, problems, reading=MIT):
     key = f'qf{n:02}'
-    b = Book(key, f'Quantitative Finance {n} — {title}', f'finance/{key}.ipynb')
+    b = Book(key, f'Quantitative Finance {n} — {title}', f'finance/{key}-expanded.ipynb')
     b.md(f"""# {title}
 **Quantitative Finance · Week {n} of 10**
 
@@ -17,6 +18,7 @@ def week(n, title, question, start, theory, quick, mistake, prediction, experime
 Run the setup cell with Shift+Enter. Replace each ellipsis with your answer.
 Use paper first, then test your reasoning. All figures are hypothetical, in euros per share
 unless specified. These models are for study only. No live quotes or personal positions are used.""")
+    introduction(b)
     b.start([(start[0], 'num', start[1], start[2])])
     b.md('## Build the model\n' + theory)
     b.ask(quick[0], 'num', quick[1], quick[2], traps=[mistake])
@@ -34,6 +36,7 @@ Add **sure=False** to a check if uncertain. Enter percentages as numbers, e.g. 8
     assert len(problems) == 5
     for prompt, answer, hint, solution in problems:
         b.problem(title, prompt, 'num', answer, hints=[hint], solution=solution)
+    workshop(b)
     b.code('report()')
     b.md(f"""## Tomorrow, without notes
 Answer the opening question in two sentences and give one assumption that could change your answer.

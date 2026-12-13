@@ -82,18 +82,18 @@ const CURRICULUM = [
   },
   {
     id: 'finance', title: 'Track — Quantitative Finance',
-    desc: 'Ten weekly notebooks with interactive Python experiments. Start with algebra and percentages. Review logarithms before week 4 and derivatives before week 6. All prices are synthetic. Finish a week with 80% correct on the first attempt or correct every missed problem on retry.',
+    desc: 'Expanded edition · Ten weekly notebooks with worked cases, model comparisons and independent investigations. Start with algebra and percentages. Review logarithms before week 4 and derivatives before week 6. All prices are synthetic. Finish a week with 80% correct on the first attempt or correct every missed problem on retry.',
     units: [
-      { id: 'qf01', labs: [['Markets Lab', 'shared/markets/index.html#week=1']], title: "Returns and distributions", weeks: 'week 1', topics: "How can an average return of zero leave you poorer?", notebooks: [{ id: 'qf01', title: 'Finance 1 — Returns and distributions', path: 'finance/qf01.ipynb' }] },
-      { id: 'qf02', labs: [['Markets Lab', 'shared/markets/index.html#week=2']], title: "Random walks", weeks: 'week 2', topics: "Does four times as much time mean four times as much uncertainty?", notebooks: [{ id: 'qf02', title: 'Finance 2 — Random walks', path: 'finance/qf02.ipynb' }] },
-      { id: 'qf03', labs: [['Markets Lab', 'shared/markets/index.html#week=3']], title: "Expected value and option payoffs", weeks: 'week 3', topics: "Can you win nine times out of ten and still lose money?", notebooks: [{ id: 'qf03', title: 'Finance 3 — Expected value and option payoffs', path: 'finance/qf03.ipynb' }] },
-      { id: 'qf04', labs: [['Markets Lab', 'shared/markets/index.html#week=4']], title: "Brownian motion and simulation", weeks: 'week 4', topics: "Why does a model with zero expected price growth need a negative log drift?", notebooks: [{ id: 'qf04', title: 'Finance 4 — Brownian motion and simulation', path: 'finance/qf04.ipynb' }] },
-      { id: 'qf05', labs: [['Markets Lab', 'shared/markets/index.html#week=5']], title: "Replication and Black–Scholes", weeks: 'week 5', topics: "Why can two people disagree on expected growth yet calculate the same call price?", notebooks: [{ id: 'qf05', title: 'Finance 5 — Replication and Black–Scholes', path: 'finance/qf05.ipynb' }] },
-      { id: 'qf06', labs: [['Markets Lab', 'shared/markets/index.html#week=6']], title: "The Greeks", weeks: 'week 6', topics: "Why can a short option lose money even as time passes?", notebooks: [{ id: 'qf06', title: 'Finance 6 — The Greeks', path: 'finance/qf06.ipynb' }] },
-      { id: 'qf07', labs: [['Markets Lab', 'shared/markets/index.html#week=7']], title: "Implied volatility", weeks: 'week 7', topics: "How do you recover an invisible model input from a quoted price?", notebooks: [{ id: 'qf07', title: 'Finance 7 — Implied volatility', path: 'finance/qf07.ipynb' }] },
-      { id: 'qf08', labs: [['Markets Lab', 'shared/markets/index.html#week=8']], title: "Portfolio risk", weeks: 'week 8', topics: "When do two holdings behave like one concentrated exposure?", notebooks: [{ id: 'qf08', title: 'Finance 8 — Portfolio risk', path: 'finance/qf08.ipynb' }] },
-      { id: 'qf09', labs: [['Markets Lab', 'shared/markets/index.html#week=9']], title: "Covered calls and cash-secured puts", weeks: 'week 9', topics: "What risk do two apparently different income strategies share?", notebooks: [{ id: 'qf09', title: 'Finance 9 — Covered calls and cash-secured puts', path: 'finance/qf09.ipynb' }] },
-      { id: 'qf10', labs: [['Markets Lab', 'shared/markets/index.html#week=10']], title: "Drawdowns and capital stress", weeks: 'week 10', topics: "Can a fully funded position still breach a loss budget?", notebooks: [{ id: 'qf10', title: 'Finance 10 — Drawdowns and capital stress', path: 'finance/qf10.ipynb' }] },
+      { id: 'qf01', labs: [['Markets Lab', 'shared/markets/index.html#week=1']], title: "Returns and distributions", weeks: 'week 1', topics: "How can an average return of zero leave you poorer?", notebooks: [{ id: 'qf01', title: 'Finance 1 — Returns and distributions', path: 'finance/qf01-expanded.ipynb' }] },
+      { id: 'qf02', labs: [['Markets Lab', 'shared/markets/index.html#week=2']], title: "Random walks", weeks: 'week 2', topics: "Does four times as much time mean four times as much uncertainty?", notebooks: [{ id: 'qf02', title: 'Finance 2 — Random walks', path: 'finance/qf02-expanded.ipynb' }] },
+      { id: 'qf03', labs: [['Markets Lab', 'shared/markets/index.html#week=3']], title: "Expected value and option payoffs", weeks: 'week 3', topics: "Can you win nine times out of ten and still lose money?", notebooks: [{ id: 'qf03', title: 'Finance 3 — Expected value and option payoffs', path: 'finance/qf03-expanded.ipynb' }] },
+      { id: 'qf04', labs: [['Markets Lab', 'shared/markets/index.html#week=4']], title: "Brownian motion and simulation", weeks: 'week 4', topics: "Why does a model with zero expected price growth need a negative log drift?", notebooks: [{ id: 'qf04', title: 'Finance 4 — Brownian motion and simulation', path: 'finance/qf04-expanded.ipynb' }] },
+      { id: 'qf05', labs: [['Markets Lab', 'shared/markets/index.html#week=5']], title: "Replication and Black–Scholes", weeks: 'week 5', topics: "Why can two people disagree on expected growth yet calculate the same call price?", notebooks: [{ id: 'qf05', title: 'Finance 5 — Replication and Black–Scholes', path: 'finance/qf05-expanded.ipynb' }] },
+      { id: 'qf06', labs: [['Markets Lab', 'shared/markets/index.html#week=6']], title: "The Greeks", weeks: 'week 6', topics: "Why can a short option lose money even as time passes?", notebooks: [{ id: 'qf06', title: 'Finance 6 — The Greeks', path: 'finance/qf06-expanded.ipynb' }] },
+      { id: 'qf07', labs: [['Markets Lab', 'shared/markets/index.html#week=7']], title: "Implied volatility", weeks: 'week 7', topics: "How do you recover an invisible model input from a quoted price?", notebooks: [{ id: 'qf07', title: 'Finance 7 — Implied volatility', path: 'finance/qf07-expanded.ipynb' }] },
+      { id: 'qf08', labs: [['Markets Lab', 'shared/markets/index.html#week=8']], title: "Portfolio risk", weeks: 'week 8', topics: "When do two holdings behave like one concentrated exposure?", notebooks: [{ id: 'qf08', title: 'Finance 8 — Portfolio risk', path: 'finance/qf08-expanded.ipynb' }] },
+      { id: 'qf09', labs: [['Markets Lab', 'shared/markets/index.html#week=9']], title: "Covered calls and cash-secured puts", weeks: 'week 9', topics: "What risk do two apparently different income strategies share?", notebooks: [{ id: 'qf09', title: 'Finance 9 — Covered calls and cash-secured puts', path: 'finance/qf09-expanded.ipynb' }] },
+      { id: 'qf10', labs: [['Markets Lab', 'shared/markets/index.html#week=10']], title: "Drawdowns and capital stress", weeks: 'week 10', topics: "Can a fully funded position still breach a loss budget?", notebooks: [{ id: 'qf10', title: 'Finance 10 — Drawdowns and capital stress', path: 'finance/qf10-expanded.ipynb' }] },
     ],
   },
 ];
@@ -103,7 +103,7 @@ CURRICULUM.push(...[
   {
     "id": "life",
     "title": "Chemistry from first principles",
-    "desc": "Life Sciences · Weeks 1–6",
+    "desc": "Life Sciences · Weeks 1–6 · Expanded edition with worked cases, model comparisons and independent investigations.",
     "units": [
       {
         "id": "ls01",
@@ -114,7 +114,7 @@ CURRICULUM.push(...[
           {
             "id": "ls01",
             "title": "Open lesson",
-            "path": "life/ls01.ipynb"
+            "path": "life/ls01-expanded.ipynb"
           }
         ]
       },
@@ -127,7 +127,7 @@ CURRICULUM.push(...[
           {
             "id": "ls02",
             "title": "Open lesson",
-            "path": "life/ls02.ipynb"
+            "path": "life/ls02-expanded.ipynb"
           }
         ]
       },
@@ -140,7 +140,7 @@ CURRICULUM.push(...[
           {
             "id": "ls03",
             "title": "Open lesson",
-            "path": "life/ls03.ipynb"
+            "path": "life/ls03-expanded.ipynb"
           }
         ]
       },
@@ -153,7 +153,7 @@ CURRICULUM.push(...[
           {
             "id": "ls04",
             "title": "Open lesson",
-            "path": "life/ls04.ipynb"
+            "path": "life/ls04-expanded.ipynb"
           }
         ]
       },
@@ -166,7 +166,7 @@ CURRICULUM.push(...[
           {
             "id": "ls05",
             "title": "Open lesson",
-            "path": "life/ls05.ipynb"
+            "path": "life/ls05-expanded.ipynb"
           }
         ]
       },
@@ -179,7 +179,7 @@ CURRICULUM.push(...[
           {
             "id": "ls06",
             "title": "Open lesson",
-            "path": "life/ls06.ipynb"
+            "path": "life/ls06-expanded.ipynb"
           }
         ]
       }
@@ -188,7 +188,7 @@ CURRICULUM.push(...[
   {
     "id": "life7",
     "title": "Biology from first principles",
-    "desc": "Life Sciences · Weeks 7–22",
+    "desc": "Life Sciences · Weeks 7–22 · Expanded edition with worked cases, model comparisons and independent investigations.",
     "units": [
       {
         "id": "ls07",
@@ -199,7 +199,7 @@ CURRICULUM.push(...[
           {
             "id": "ls07",
             "title": "Open lesson",
-            "path": "life/ls07.ipynb"
+            "path": "life/ls07-expanded.ipynb"
           }
         ]
       },
@@ -212,7 +212,7 @@ CURRICULUM.push(...[
           {
             "id": "ls08",
             "title": "Open lesson",
-            "path": "life/ls08.ipynb"
+            "path": "life/ls08-expanded.ipynb"
           }
         ]
       },
@@ -225,7 +225,7 @@ CURRICULUM.push(...[
           {
             "id": "ls09",
             "title": "Open lesson",
-            "path": "life/ls09.ipynb"
+            "path": "life/ls09-expanded.ipynb"
           }
         ]
       },
@@ -238,7 +238,7 @@ CURRICULUM.push(...[
           {
             "id": "ls10",
             "title": "Open lesson",
-            "path": "life/ls10.ipynb"
+            "path": "life/ls10-expanded.ipynb"
           }
         ]
       },
@@ -251,7 +251,7 @@ CURRICULUM.push(...[
           {
             "id": "ls11",
             "title": "Open lesson",
-            "path": "life/ls11.ipynb"
+            "path": "life/ls11-expanded.ipynb"
           }
         ]
       },
@@ -264,7 +264,7 @@ CURRICULUM.push(...[
           {
             "id": "ls12",
             "title": "Open lesson",
-            "path": "life/ls12.ipynb"
+            "path": "life/ls12-expanded.ipynb"
           }
         ]
       },
@@ -277,7 +277,7 @@ CURRICULUM.push(...[
           {
             "id": "ls13",
             "title": "Open lesson",
-            "path": "life/ls13.ipynb"
+            "path": "life/ls13-expanded.ipynb"
           }
         ]
       },
@@ -290,7 +290,7 @@ CURRICULUM.push(...[
           {
             "id": "ls14",
             "title": "Open lesson",
-            "path": "life/ls14.ipynb"
+            "path": "life/ls14-expanded.ipynb"
           }
         ]
       },
@@ -303,7 +303,7 @@ CURRICULUM.push(...[
           {
             "id": "ls15",
             "title": "Open lesson",
-            "path": "life/ls15.ipynb"
+            "path": "life/ls15-expanded.ipynb"
           }
         ]
       },
@@ -316,7 +316,7 @@ CURRICULUM.push(...[
           {
             "id": "ls16",
             "title": "Open lesson",
-            "path": "life/ls16.ipynb"
+            "path": "life/ls16-expanded.ipynb"
           }
         ]
       },
@@ -329,7 +329,7 @@ CURRICULUM.push(...[
           {
             "id": "ls17",
             "title": "Open lesson",
-            "path": "life/ls17.ipynb"
+            "path": "life/ls17-expanded.ipynb"
           }
         ]
       },
@@ -342,7 +342,7 @@ CURRICULUM.push(...[
           {
             "id": "ls18",
             "title": "Open lesson",
-            "path": "life/ls18.ipynb"
+            "path": "life/ls18-expanded.ipynb"
           }
         ]
       },
@@ -355,7 +355,7 @@ CURRICULUM.push(...[
           {
             "id": "ls19",
             "title": "Open lesson",
-            "path": "life/ls19.ipynb"
+            "path": "life/ls19-expanded.ipynb"
           }
         ]
       },
@@ -368,7 +368,7 @@ CURRICULUM.push(...[
           {
             "id": "ls20",
             "title": "Open lesson",
-            "path": "life/ls20.ipynb"
+            "path": "life/ls20-expanded.ipynb"
           }
         ]
       },
@@ -381,7 +381,7 @@ CURRICULUM.push(...[
           {
             "id": "ls21",
             "title": "Open lesson",
-            "path": "life/ls21.ipynb"
+            "path": "life/ls21-expanded.ipynb"
           }
         ]
       },
@@ -394,7 +394,7 @@ CURRICULUM.push(...[
           {
             "id": "ls22",
             "title": "Open lesson",
-            "path": "life/ls22.ipynb"
+            "path": "life/ls22-expanded.ipynb"
           }
         ]
       }
@@ -403,7 +403,7 @@ CURRICULUM.push(...[
   {
     "id": "life23",
     "title": "Human physiology and neuroscience",
-    "desc": "Life Sciences · Weeks 23–34",
+    "desc": "Life Sciences · Weeks 23–34 · Expanded edition with worked cases, model comparisons and independent investigations.",
     "units": [
       {
         "id": "ls23",
@@ -414,7 +414,7 @@ CURRICULUM.push(...[
           {
             "id": "ls23",
             "title": "Open lesson",
-            "path": "life/ls23.ipynb"
+            "path": "life/ls23-expanded.ipynb"
           }
         ]
       },
@@ -427,7 +427,7 @@ CURRICULUM.push(...[
           {
             "id": "ls24",
             "title": "Open lesson",
-            "path": "life/ls24.ipynb"
+            "path": "life/ls24-expanded.ipynb"
           }
         ]
       },
@@ -440,7 +440,7 @@ CURRICULUM.push(...[
           {
             "id": "ls25",
             "title": "Open lesson",
-            "path": "life/ls25.ipynb"
+            "path": "life/ls25-expanded.ipynb"
           }
         ]
       },
@@ -453,7 +453,7 @@ CURRICULUM.push(...[
           {
             "id": "ls26",
             "title": "Open lesson",
-            "path": "life/ls26.ipynb"
+            "path": "life/ls26-expanded.ipynb"
           }
         ]
       },
@@ -466,7 +466,7 @@ CURRICULUM.push(...[
           {
             "id": "ls27",
             "title": "Open lesson",
-            "path": "life/ls27.ipynb"
+            "path": "life/ls27-expanded.ipynb"
           }
         ]
       },
@@ -479,7 +479,7 @@ CURRICULUM.push(...[
           {
             "id": "ls28",
             "title": "Open lesson",
-            "path": "life/ls28.ipynb"
+            "path": "life/ls28-expanded.ipynb"
           }
         ]
       },
@@ -492,7 +492,7 @@ CURRICULUM.push(...[
           {
             "id": "ls29",
             "title": "Open lesson",
-            "path": "life/ls29.ipynb"
+            "path": "life/ls29-expanded.ipynb"
           }
         ]
       },
@@ -505,7 +505,7 @@ CURRICULUM.push(...[
           {
             "id": "ls30",
             "title": "Open lesson",
-            "path": "life/ls30.ipynb"
+            "path": "life/ls30-expanded.ipynb"
           }
         ]
       },
@@ -518,7 +518,7 @@ CURRICULUM.push(...[
           {
             "id": "ls31",
             "title": "Open lesson",
-            "path": "life/ls31.ipynb"
+            "path": "life/ls31-expanded.ipynb"
           }
         ]
       },
@@ -531,7 +531,7 @@ CURRICULUM.push(...[
           {
             "id": "ls32",
             "title": "Open lesson",
-            "path": "life/ls32.ipynb"
+            "path": "life/ls32-expanded.ipynb"
           }
         ]
       },
@@ -544,7 +544,7 @@ CURRICULUM.push(...[
           {
             "id": "ls33",
             "title": "Open lesson",
-            "path": "life/ls33.ipynb"
+            "path": "life/ls33-expanded.ipynb"
           }
         ]
       },
@@ -557,7 +557,7 @@ CURRICULUM.push(...[
           {
             "id": "ls34",
             "title": "Open lesson",
-            "path": "life/ls34.ipynb"
+            "path": "life/ls34-expanded.ipynb"
           }
         ]
       }
