@@ -1,6 +1,6 @@
 # Personal University of Engineering & Science
 
-A self-study curriculum with **63 guided notebooks and five interactive labs**. Work through the maths on paper, run Python in your browser, then change the assumptions and see where your reasoning holds up.
+A self-study curriculum with **63 guided notebooks and six interactive labs**. Work through the maths on paper, run Python in your browser, then change the assumptions and see where your reasoning holds up.
 
 [Open the course map](https://pesl98.github.io/train/) · [Try Markets Lab](https://pesl98.github.io/train/shared/markets/index.html#week=3) · [Run locally](#run-locally) · [Adapt the lessons](CONTRIBUTING.md) · [Licences](#licences)
 
@@ -27,7 +27,7 @@ The expected payout is 0.10 × €40 = €4 per share. With a €3 premium, the 
 | [Quantitative finance](https://pesl98.github.io/train/#finance) | 10 weeks on compounding, random walks, option pricing, hedging and portfolio risk | [Derive Euler’s number](https://pesl98.github.io/train/shared/markets/index.html#week=1&growth=1) |
 | [Life sciences](https://pesl98.github.io/train/#life) | 34 weeks of chemistry, biology, physiology and neuroscience, starting with atoms and charge | [Start without prior biology](https://pesl98.github.io/train/learn/notebooks/notebooks/index.html?path=life/ls01-expanded.ipynb) |
 
-The course map also shows planned units, including later engineering topics and the machine learning notebook series. The five labs already run independently. The hosted site may ask for a password. You can run your own copy locally.
+The course map also shows planned units, including later engineering topics and the machine learning notebook series. The six labs already run independently. The hosted site may ask for a password. You can run your own copy locally.
 
 ## Learn with the notebooks
 
@@ -48,6 +48,7 @@ Finance and life sciences split each week into three sessions. Build the model, 
 | [Voltaic](https://pesl98.github.io/train/voltaic/index.html) | Build a circuit, inspect its waveform and run a simulated Arduino sketch. The simulator translates a teaching subset of C++ to JavaScript. |
 | [Robotics](https://pesl98.github.io/train/robotics/index.html) | Move the target of a two-link arm and explore inverse kinematics and PID control. |
 | [Physics](https://pesl98.github.io/train/physics/index.html#exp=osc&F0=0&c=0) | Start with an unforced oscillator and add damping. Predict how the amplitude changes. |
+| [Suspension](https://pesl98.github.io/train/physics/suspension/index.html) | Compare the Cayman GTS 4.0 and GR86 over a speed hump. Increase rebound damping on one car and check how quickly it settles. Both use estimated suspension settings. |
 | [AI and machine learning](https://pesl98.github.io/train/ml/index.html) | Watch a neural network learn a decision boundary or compare optimisers on the same problem. |
 
 The finance examples use synthetic data. The finance and life sciences models are educational and simplify real-world behaviour.
@@ -62,7 +63,7 @@ cd train
 python -m http.server 5178 --bind 127.0.0.1
 ```
 
-Open [127.0.0.1:5178](http://127.0.0.1:5178/). This starts the course map and all five labs. **For the notebooks, [build JupyterLite](CONTRIBUTING.md#build-the-notebooks) first.** The repository contains their sources and the build generates the browser environment.
+Open [127.0.0.1:5178](http://127.0.0.1:5178/). This starts the course map and all six labs. **For the notebooks, [build JupyterLite](CONTRIBUTING.md#build-the-notebooks) first.** The repository contains their sources and the build generates the browser environment.
 
 To report an error, [open an issue](https://github.com/pesl98/train/issues) with the lesson or lab link, your inputs and the result you expected. For simulations, include the random seed.
 

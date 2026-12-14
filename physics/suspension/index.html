@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suspension Lab</title><script src="../../shared/gate.js"></script><link rel="stylesheet" href="style.css"></head>
+<body><header><div><a class="home" aria-label="Course map" href="../../index.html">←</a> Suspension Lab</div><nav><button id="notes">Model & sources</button><button id="save">Export CSV ↓</button></nav></header>
+<main><aside>
+<div class="tag">01 &nbsp; Vehicle</div><select id="car"><option>Porsche 718 Cayman GTS 4.0</option><option>Toyota GR86</option></select>
+<p id="spec"></p>
+<div class="tag">02 &nbsp; Test conditions</div>
+<select id="test"><option>Speed hump</option><option>Pothole · left</option><option>Kerb · left</option><option>Braking</option><option>Acceleration</option><option>Left turn</option><option>Braking + hump</option><option>Eight repeated bumps</option></select>
+<div id="conditions"></div>
+<div class="tag">03 &nbsp; Suspension setup</div>
+<div class="tabs" id="axles"><button>Front</button><button>Rear</button><button>Body</button></div>
+<p id="axle"></p><div id="tune"></div>
+<button id="reset">Reset selected car</button>
+</aside>
+<article>
+<section><div class="top"><div><div class="tag" id="label"></div><h1 id="model"></h1></div><div class="tabs" id="views"><button>Left</button><button>Right</button><button>Front axle</button><button>Rear axle</button></div></div>
+<canvas id="scene" width="1800" height="650"></canvas>
+<div class="strip"><span>Suspension travel &nbsp; / &nbsp; + compression</span><label><input id="overlay" type="checkbox"> Show struts & CG</label></div>
+<div class="transport"><button id="play">▶ Run</button><button id="back" title="Return to start">↺</button><input id="time" type="range" min="0" max="1000" value="0" aria-label="Time"><output id="seconds"></output><select id="rate" aria-label="Playback speed"><option value=".1">0.1×</option><option value=".25">0.25×</option><option value=".5" selected>0.5×</option><option value="1">1×</option></select></div>
+</section>
+<div class="metrics" id="metrics"></div>
+<section><div class="top"><select id="metric" aria-label="Plot channel"></select><select id="corner" aria-label="Wheel"><option>Front left</option><option>Front right</option><option>Rear left</option><option>Rear right</option></select></div>
+<div id="legend"></div><canvas id="graph" width="1800" height="360"></canvas>
+<div id="stats"></div></section>
+<section style="margin-top:12px"><div class="top"><div class="tag">Damper force vs shaft speed</div><small>Rebound (−) / Compression (+)</small></div>
+<canvas id="dyno" width="1800" height="420"></canvas><div id="damping"></div></section>
+<section class="table"><div class="tag">Live wheel data · positive travel is compression</div><table id="readout"></table></section>
+<p>Illustrative vehicle models · Suspension calibration is estimated. See Model & sources for assumptions.</p>
+</article></main>
+<dialog id="doc"><button onclick="this.parentNode.close()" style="float:right">Close</button>
+<h2>Model & sources</h2>
+<p>Seven degrees of freedom. The sprung body moves vertically and rotates in pitch and roll. Four independent wheel masses move vertically. The C engine integrates at 1,000 Hz with fourth-order Runge–Kutta and samples every 8 ms. Both cars see the same inputs. Each car retains its own edits until reset or reload.</p>
+<h3>Reading the model</h3>
+<p>Up, nose-up and left-side-up are positive. Left turns load the right wheels. Static weight is included in tyre and support loads. Spring, damper, stop and bar forces are changes from rest, positive upwards on the body. Travel equals wheel displacement minus body displacement at that corner. Wheel rate = coil rate × motion ratio². The same ratio applies to damper stroke. Beyond the knee velocity, the damper force curve continues at the specified fraction of its initial slope.</p>
+<p>The damper diagram shows signed shaft force in newtons against shock speed in m/s. Dots show left and right shaft operating points. The damping ratios are low-speed estimates for a single corner, ignoring tyre and bar compliance. The anti-roll rate acts on the difference in wheel travel across each axle. Quadratic bump and droop stops begin at the specified travel. The stop parameter is the effective secant rate 20 mm beyond engagement. Tyres are unilateral linear springs. Zero normal force indicates loss of contact. The side view magnifies vertical motions, including the road, and shows schematic struts. The axle view is a force diagram, not a reconstruction of suspension links.</p>
+<p>Longitudinal and lateral accelerations are prescribed smooth pulses from 0.75 to 3.75 seconds. Pitch and roll moments use total mass × acceleration × effective CG height, with small rotations. The hump starts at the distance travelled in 1.5 seconds at the initial speed. Braking may stop the car before it reaches the hump. Each road feature has a smooth cubic rise and fall. Brake dive, acceleration squat and steady load transfer are represented. The model omits anti-dive geometry, roll centres, yaw, steering links, tyre slip, traction limits, braking systems, downforce and active damper control. Extreme inputs may be physically unattainable.</p>
+<h3>Photographs</h3><p>Profiles load from the original websites. If a photograph is unavailable the simulator draws an illustration instead.</p>
+<p>Yellow Cayman GTS 4.0 from <a target="_blank" href="https://www.justcars.com.au/cars-for-sale/2022-porsche-718-982-my22-cayman-gts-4-0-7-sp-auto-dual-clutch-sedan/JACFFD5378888">JUST CARS / Lorbek</a> (pictured car is PDK, simulation uses manual specifications). Red GR86 from <a target="_blank" href="https://media.toyota.co.uk/images/gr86-exterior-static-european-spec-2022-current/">Toyota UK Media</a>. Images remain the property of their respective owners. The Left and Right tabs choose which side’s wheel data animates the same profile. Vehicle bodies and wheels are separately rendered for illustration. The wheel centres move vertically. Spoke rotation and tyre deformation are not depicted.</p><h3>Inputs and provenance</h3>
+<p><a href="https://media.porsche.com/mediakit/718-gts-40/technische-daten-new/718-cayman-gts-4.0-mt/PAG_718CaymanGTS40_MT_TD_FR.pdf" target="_blank">Porsche 718 Cayman GTS 4.0 manual</a> · 1,405 kg DIN, 2,475 mm wheelbase, 1,527/1,535 mm tracks. 235/35 ZR20 and 265/35 ZR20. Struts both ends. The 45% front mass assumption is estimated. Fixed curves approximate the dampers, without PASM logic.</p>
+<p><a href="https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/230123M-GR86-Tech-Spec.pdf" target="_blank">Toyota GR86 UK</a> · 1,276 kg chosen from the 1,276–1,316 kg range. Wheelbase 2,575 mm. Tracks 1,520/1,550 mm. 215/40R18. MacPherson front, double wishbone rear. <a href="https://newsroom.toyota.eu/all-new-toyota-gr86/" target="_blank">Toyota Europe</a> reports 53% front.</p>
+<p>All remaining calibration inputs, including CG height, inertias, rates, ratios, damping, travel limits, bar stiffness and unsprung masses, are illustrative estimates. No vehicle measurements were used to validate them. Use this model to explore relationships. It cannot establish real-car handling, safety or component settings.</p></dialog>
+<script src="photo.js"></script><script src="app.js"></script></body></html>

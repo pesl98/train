@@ -26,7 +26,7 @@ The [build script](learn/tools/build.sh) regenerates the diagnostic and lesson n
 | Finance | [Weekly models](learn/tools/units/finance.py), [additional investigations](learn/tools/units/finance_depth.py) and [cases](learn/tools/units/finance_cases.txt) |
 | Life sciences | [Lesson data](learn/tools/units/life.txt), [generator](learn/tools/units/life.py), [figures](learn/tools/units/life_figures.py) and [cases](learn/tools/units/life_cases.txt) |
 | Shared workshops | [Workshop generator](learn/tools/units/workshop.py) and [oral prompts](learn/tools/units/explain.txt) |
-| Lab simulations | [Markets](shared/markets/), [electronics](voltaic/), [robotics](robotics/), [physics](physics/), [machine learning](ml/) and [shared theory panel](shared/theory.js) |
+| Lab simulations | [Markets](shared/markets/), [electronics](voltaic/), [robotics](robotics/), [physics](physics/), [suspension](physics/suspension/), [machine learning](ml/) and [shared theory panel](shared/theory.js) |
 
 ## Add or revise a lesson
 
@@ -55,6 +55,7 @@ Use Node.js to run the lab tests directly.
 node shared/markets/test.js
 node voltaic/test/cpp.test.js
 node ml/test/nn.test.js
+node physics/suspension/test.cjs
 ```
 
 For a Markets Lab change, pin a baseline, vary one parameter and reopen the copied link. The pin keeps the first plotted series. Shared links and CSV exports describe the current scenario. Use a fixed seed to reproduce stochastic results.

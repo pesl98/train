@@ -6,6 +6,7 @@
    A unit with a single `notebook` path gets a plain "Open notebook" link; `labs` link to simulators. */
 const LAB = {
   volt: ['Voltaic', 'voltaic/index.html'],
+  suspension: ['Suspension Lab', 'physics/suspension/index.html'],
   phys: ['Physics Lab', 'physics/index.html'],
   rob: ['Robotics Lab', 'robotics/index.html'],
   ml: ['AI & ML Lab', 'ml/index.html'],
@@ -59,7 +60,7 @@ const CURRICULUM = [
       { id: 'u6', title: 'Complex numbers & phasors', weeks: 'weeks 16–17', topics: 'Rectangular and polar form, Euler\'s formula, roots, impedance. Taught from scratch.', labs: [LAB.volt] },
       { id: 'u7', title: 'Vectors, matrices & linear systems', weeks: 'weeks 18–20', topics: 'Gaussian elimination, determinants, matrix algebra — the same method Voltaic uses to solve a circuit.', labs: [LAB.volt] },
       { id: 'u8', title: 'Eigenvalues & diagonalisation', weeks: 'weeks 21–22', topics: 'Eigenvectors, stability, normal modes of coupled oscillators.', labs: [LAB.phys] },
-      { id: 'u9', title: 'Second-order ODEs & oscillators', weeks: 'weeks 23–24', topics: 'Damped and driven oscillation, resonance, transients.', labs: [LAB.phys] },
+      { id: 'u9', title: 'Second-order ODEs & oscillators', weeks: 'weeks 23–24', topics: 'Damped and driven oscillation, resonance, transients.', labs: [LAB.phys, LAB.suspension] },
       { id: 'u10', title: 'Newtonian mechanics', weeks: 'weeks 25–26', topics: 'Forces, energy, momentum, central forces, Kepler orbits.', labs: [LAB.phys, LAB.rob] },
     ],
   },
