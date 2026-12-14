@@ -1,5 +1,6 @@
 """Ten self-contained notebooks. All prices and paths are synthetic."""
 from nbkit import Book
+from finance_depth import investigate
 from workshop import introduction, workshop
 
 MIT = 'https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/'
@@ -9,7 +10,7 @@ OIC = 'https://www.optionseducation.org/strategies/all-strategies/cash-secured-p
 def week(n, title, question, start, theory, quick, mistake, prediction, experiment,
          reflection, problems, reading=MIT):
     key = f'qf{n:02}'
-    b = Book(key, f'Quantitative Finance {n} — {title}', f'finance/{key}-expanded.ipynb')
+    b = Book(key, f'Quantitative Finance {n} — {title}', f'finance/{key}-models.ipynb')
     b.md(f"""# {title}
 **Quantitative Finance · Week {n} of 10**
 
@@ -26,8 +27,10 @@ unless specified. These models are for study only. No live quotes or personal po
          '\n\nWrite your prediction below. Run the experiment, change one input and explain the result.')
     b.code('# My prediction and reasoning\n')
     b.code(experiment.strip())
+    investigate(b, n)
     b.md('### Markets Lab\nRun the next cell for the interactive version. Pin a baseline and change one input. Explain any difference between the two curves. Open in a new tab for more space.')
-    b.code(f"lab('shared/markets', height=850, week={n})")
+    mode = {1: ', growth=1', 5: ', pricing=1'}.get(n, '')
+    b.code(f"lab('shared/markets', height=850, week={n}{mode})")
     b.md('## Interpret the evidence\n' + reflection + """
 
 ## Independent problems

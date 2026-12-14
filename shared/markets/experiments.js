@@ -2,7 +2,14 @@ const {seq,price,greeks,implied,random,position,styles,replay,tail,simulate}=Mar
 const num=(x,d=2)=>Number(x.toFixed(d)).toLocaleString('en-GB',{maximumFractionDigits:d});
 const eur=(x,d=2)=>(x<0?'−':'')+'€'+num(Math.abs(x),d);
 const pct=x=>num(100*x)+'%';
+const budgets=[1000,5000,20000,100000];
 const fields={
+  growth:['Experiment',['Alternating returns','Euler’s number & interest'],0],
+  nominal:['Nominal rate (%)',-20,100,100,.5],
+  frequency:['Credits per year',1,365,12],
+  pricing:['Experiment',['Price vs spot','Monte Carlo convergence'],0],
+  draws:['Terminal payoffs',budgets.map(n=>num(n,0)),2],
+  estimator:['Estimator',['Independent','Antithetic pairs'],0],
   spot:['Entry price (€)',10,2000,100],strike:['Strike (€)',5,2500,105],
   days:['Days to expiry',1,730,60], vol:['Annual volatility (%)',1,100,30],
   rate:['Rate (%)',-5,15,5,.25],count:['Contracts × 100',1,20,1],
@@ -23,11 +30,11 @@ const fields={
   reference:['Overlay',['Show shares','Hide shares'],0]
 };
 const lessons=[
-['Compounding','Compounding & volatility','move pairs','A gain of 20% followed by a loss of 20% leaves €100 at…',['€100','€96'],1,'The loss applies to €120. One pair multiplies wealth by 1 − swing².','Each pair contains equal percentage moves in opposite directions. Arithmetic mean return is zero. No dividends, leverage or costs.'],
+['Compounding','Compounding & volatility','growth move pairs','A gain of 20% followed by a loss of 20% leaves €100 at…',['€100','€96'],1,'The loss applies to €120. One pair multiplies wealth by 1 − swing².','Each pair contains equal percentage moves in opposite directions. Arithmetic mean return is zero. No dividends, leverage or costs.'],
 ['Random walk','Random walk','steps size seed','At fixed step size, quadrupling the number of independent steps makes the theoretical standard deviation…',['Twice as large','Four times as large'],0,'Independent variances add. Standard deviation is the square root of variance.','4,000 paths with independent, equally likely up and down moves. The band contains pointwise percentiles. Negative displacement is allowed.'],
 ['Expected value','Win rate vs. expected value','premium prob low','A put pays you €3. There is a 10% chance you owe €40 and otherwise you owe zero. Expected profit?',['€3','−€1','€2.70'],1,'Subtract the expected payout of €4 from the premium of €3.','Two expiry states for a written €100 put. Normal finish €110, crash finish chosen at right. Expected profit = premium − probability × (100 − crash price). Per share, zero interest and costs.'],
 ['Price paths','Geometric Brownian motion','drift vol years seed','At zero drift, what happens to the theoretical median as volatility rises?',['Falls','Stays at €100','Rises'],0,'The log drift includes −σ²/2. The mean stays at €100 while the median falls.','4,000 paths from €100 with 60 equal time steps. Each price multiplier is exp((μ − σ²/2) Δt + σ √Δt Z), with independent standard normal Z. No jumps. Percentiles are pointwise, not path guarantees.'],
-['Pricing','Black–Scholes pricing','asset spot strike days vol rate seed','Which input can you leave out when pricing a European call under this model?',['Strike','Your real-world return forecast','Time remaining'],1,'Risk-neutral pricing uses the risk-free rate for drift. The simulated payoffs are discounted at that rate.','European exercise, constant volatility and rate, no dividends. C = S Φ(d₁) − K exp(−rT) Φ(d₂), d₁ = [ln(S/K) + (r + σ²/2)T] / (σ√T), d₂ = d₁ − σ√T. Put via parity. 20,000 simulated terminal prices, T in calendar years.'],
+['Pricing','Black–Scholes pricing','pricing asset spot strike days vol rate draws estimator seed','Which input can you leave out when pricing a European call under this model?',['Strike','Your real-world return forecast','Time remaining'],1,'Risk-neutral pricing uses the risk-free rate for drift. The simulated payoffs are discounted at that rate.','European exercise, constant volatility and rate, no dividends. C = S Φ(d₁) − K exp(−rT) Φ(d₂), d₁ = [ln(S/K) + (r + σ²/2)T] / (σ√T), d₂ = d₁ − σ√T. Put via parity. Time in years. Each simulation discounts terminal payoffs at the continuous rate.'],
 ['Greeks','Option sensitivities','asset greek spot strike days vol rate','A call delta of 0.6 gives one short 100-share contract what share-equivalent delta?',['+60','−60','−0.6'],1,'A short position reverses the sign. Multiply by 100 for one contract.','Long European option, no dividends. Central differences use 0.1% spot bumps. Theta is the next calendar day change and vega is the change for one extra volatility point. All other inputs stay fixed.'],
 ['Implied volatility','Recover implied volatility','spot strike days rate quote','With other inputs fixed, a higher valid European call quote implies…',['Higher IV','Lower IV'],0,'A call with positive time and volatility has positive vega. A small vega makes inversion sensitive to rounding.','Find the volatility that reproduces a European call quote using 55 bisections between 0 and 500%. Zero dividends. The curve displays the first 100% or more when needed. Prices outside the bracket have no displayed solution.'],
 ['Portfolio risk','Portfolio loss distribution','cash weight rho conf seed','Two equal holdings have identical volatility and correlation +1. Diversification reduces volatility by…',['50%','0%'],1,'The holdings move together. Try a correlation of −1 and a 60% weight in A to see exact cancellation with the lab’s unequal volatilities.','10,000 one-year scenarios. Two zero-mean normal simple returns with annual standard deviations 20% and 30%. Loss = −capital × portfolio return. VaR uses nearest rank. Expected shortfall averages the worst remaining scenarios. Normal returns can understate extreme risk and imply losses beyond capital.'],
@@ -35,12 +42,32 @@ const lessons=[
 ['Stress test','Capital stress test','cash count premium finish budget','A put is fully cash secured. Can it still exceed a portfolio loss limit?',['Yes','No'],0,'Cash coverage funds assignment. Loss at expiry depends on strike, premium and the final share price.','Short €95 puts, 100 shares each. Cash reserved before premiums = €9,500 per contract. Loss = 100 × contracts × [max(95 − finish, 0) − premium]. Negative loss is a profit. This scenario gives no probability or interim margin requirement.']
 ];
 const replayLesson=['Replay','Strategy replay','view vol iv cost month crash seed','Do matching covered calls and secured puts diverge in this frictionless parity model with identical costs?',['Yes','No'],1,'Both deliver the lower of the stock and strike, plus equal premiums when struck at spot with zero rates. Their lines coincide.','120 synthetic months from €100. Monthly at-the-money calls and puts, zero rates, no dividends, fractional resizing each month and equal costs in basis points of wealth. Stock follows GBM with 6% drift. The extra drop multiplies one monthly gross return. No taxes, early assignment or historical quotes.'];
-const current=(w,p)=>w===9&&p.view?replayLesson:lessons[w-1];
+const interestLesson=['Growth','Where e comes from','growth nominal frequency years',
+  'At 100% nominal interest for one year, what does €1 approach as credits become more frequent?',
+  ['€2','€2.71828…','Unlimited growth'],1,'The limit of (1 + 1/m)ᵐ is e.',
+  'Hold nominal r fixed. With m credits per year the balance after T years is €1 × (1 + r/m)^(mT). Continuous growth gives exp(rT). Use the inverse exp(−rT) to discount.'];
+const samplingLesson=['Precision','Monte Carlo convergence',lessons[4][2],
+  'How many independent observations do 20,000 payoffs in antithetic pairs give?',
+  ['10,000','20,000','40,000'],0,'Each pair uses one independent shock, Z, with its mirror −Z.',
+  'European option, no dividends. Discount each payoff by exp(−rT). For pairs, average the two payoffs first. The shaded range is mean ± 1.96 sample standard errors at each checkpoint. It is an approximate pointwise interval, not a simultaneous guarantee. Early estimates and rare events can be misleading.'];
+function current(w,p){
+  if(w===1&&p.growth)return interestLesson;
+  if(w===5&&p.pricing)return samplingLesson;
+  return w===9&&p.view?replayLesson:lessons[w-1];
+}
 function calculate(w,p){
   const {spot:S,strike:K,vol,days,seed,cash,count,premium}=p;
   const T=days/365,v=vol/100,r=p.rate/100,put=!!p.asset;
   const curve=(a,b,f,n=180)=>seq(n+1,i=>{const x=a+(b-a)*i/n;return [x,...f(x)]});
   const result=(title,xlabel,names,rows,stats,insight,mark,extra={})=>({title,xlabel,names,rows,stats,insight,mark,...extra});
+  if(w===1&&p.growth){
+    const rate=p.nominal/100, years=p.years, limit=Math.exp(rate*years);
+    const balance=m=>Math.exp(years*m*Math.log1p(rate/m)), value=balance(p.frequency);
+    const rows=seq(365,i=>[i+1,balance(i+1),limit]);
+    return result('Balance from €1','Credits per year',['Discrete','Continuous limit'],rows,
+      [['Discrete',eur(value,6)],['Continuous',eur(limit,6)],['Gap',eur(limit-value,7)],['Discount factor',num(1/limit,6)]],
+      'At <b>'+p.frequency+' credits per year</b> the marker shows your balance. Set 100% and one year to recover e. Double the frequency and compare the gap.',p.frequency);
+  }
   if(w===1){
     const a=p.move/100,rows=seq(p.pairs*2+1,i=>[i,100*(1-a*a)**Math.floor(i/2)*(i%2?1+a:1),100]);
     const end=rows.at(-1)[1];
@@ -61,17 +88,15 @@ function calculate(w,p){
       'Expected payout is <b>'+eur(loss*p.prob/100)+'</b> per share. Compare that with your premium.',p.prob);
   }
   if(w===5){
-    const rng=random(seed),a=price(S,K,T,v,r,put);
-    let sum=0,squares=0;
-    for(let i=0;i<20000;i++){
-      const end=S*Math.exp((r-v*v/2)*T+v*Math.sqrt(T)*rng());
-      const x=Math.exp(-r*T)*Math.max(0,(put?-1:1)*(end-K));
-      sum+=x;squares+=x*x;
-    }
-    const mc=sum/20000,se=Math.sqrt(Math.max(0,squares/20000-mc*mc)/19999);
+    const count=budgets[p.draws];
+    const {rows,mean,se,hits,model}=Markets.convergence(S,K,T,v,r,put,seed,count,p.estimator===1);
+    const stats=[['Model price',eur(model,4)],['Monte Carlo',eur(mean,4)],['Std. error',eur(se,5)],['Difference',eur(mean-model,5)]];
+    const warning=hits<30?' <b>Rare payoff.</b> Too few positive samples for a reliable normal interval. Zero observed payouts do not prove zero value.':'';
+    const insight='<b>'+num(hits)+' of '+num(count)+'</b> payoffs were positive. '+(p.estimator?'SE uses '+num(count/2)+' independent pair averages. ':'')+
+      (p.pricing?'Final approximate 95% interval '+eur(mean-1.96*se,4)+' to '+eur(mean+1.96*se,4)+'. Change the seed and compare with the formula.':'Choose Monte Carlo convergence to see the estimate evolve.')+warning;
+    if(p.pricing)return result('Discounted price (€)','Terminal payoffs',['Estimate','Lower 95%','Upper 95%','Formula'],rows,stats,insight,null,{band:true});
     return result('Option value (€)','Share price (€)',['Model price','Expiry payoff'],curve(0,Math.max(S,K)*1.6,x=>[price(x,K,T,v,r,put),price(x,K,0,v,r,put)]),
-      [['Model price',eur(a),'good'],['Monte Carlo',eur(mc)],['Std. error',eur(se,3)],['Difference',eur(mc-a,3)]],
-      'The estimate uses <b>20,000 paths</b>. Change the seed to see sampling error while the formula stays fixed.',S);
+      stats,insight,S);
   }
   if(w===6){
     const keys=fields.greek[1],g=greeks(S,K,T,v,r,put);

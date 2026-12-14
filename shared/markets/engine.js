@@ -21,6 +21,29 @@ const Markets = (() => {
     const w=v*sqrt(T), d=(log(S/K)+r*T)/w+w/2;
     return max(0,sign*(S*cdf(sign*d)-D*cdf(sign*(d-w))));
   }
+  // The budget counts payoffs. A pair contributes one independent observation.
+  function convergence(S,K,T,v,r,put,seed,budget,paired){
+    const rng=random(seed), width=v*sqrt(T), drift=(r-v*v/2)*T;
+    const discount=exp(-r*T), model=price(S,K,T,v,r,put);
+    const rows=[], stride=paired?2:1, checkpoint=budget/40;
+    let mean=0,m2=0,hits=0,se=0;
+    function payoff(z){
+      const value=discount*max(0,(put?-1:1)*(S*exp(drift+width*z)-K));
+      if(value>0)hits++;
+      return value;
+    }
+    for(let i=1;i<=budget/stride;i++){
+      const z=rng(), value=paired?(payoff(z)+payoff(-z))/2:payoff(z);
+      const delta=value-mean;
+      mean+=delta/i;
+      m2+=delta*(value-mean);
+      if(i*stride%checkpoint===0){
+        se=sqrt(max(0,m2)/(i*(i-1)));
+        rows.push([i*stride,mean,mean-1.96*se,mean+1.96*se,model]);
+      }
+    }
+    return {rows,mean,se,hits,model};
+  }
   function implied(S,K,T,r,quote){
     let lo=0,hi=5;
     if(T<=0||quote<price(S,K,T,0,r)||quote>=S||quote>price(S,K,T,hi,r))return null;
@@ -93,6 +116,6 @@ const Markets = (() => {
     });
     return {rows,mean:avg(samples[n]),sd:sd(samples[n])};
   }
-  return {seq,avg,price,greeks,implied,random,position,styles,replay,tail,simulate};
+  return {convergence,seq,avg,price,greeks,implied,random,position,styles,replay,tail,simulate};
 })();
 if(typeof module!=='undefined')module.exports=Markets;

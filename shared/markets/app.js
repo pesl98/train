@@ -12,7 +12,7 @@ function clean(k,val){
   return Number.isFinite(+val)?+Math.min(max,Math.max(min,min+Math.round((val-min)/step)*step)).toFixed(6):defaults[k];
 }
 function initial(n){
-  return {...defaults,...({3:{},4:{vol:20},5:{strike:100,days:365,vol:20},6:{strike:100,days:30},7:{strike:100,days:365},9:{strike:105},10:{premium:2,count:2}}[n]||{})};
+  return {...defaults,...({3:{},1:{years:1},4:{vol:20},5:{strike:100,days:365,vol:20},6:{strike:100,days:30},7:{strike:100,days:365},9:{strike:105},10:{premium:2,count:2}}[n]||{})};
 }
 function load(){
   const pars=new URLSearchParams(location.hash.slice(1));
@@ -40,7 +40,7 @@ function setup(){
   cancelAnimationFrame(frame);
   defs=current(w,p);
   $('h1').textContent=defs[1];$('#week').textContent='Quantitative Finance   /   Week '+pad(w);
-  $('#lesson').href='../../learn/notebooks/notebooks/index.html?path=finance/qf'+pad(w)+'-expanded.ipynb';
+  $('#lesson').href='../../learn/notebooks/notebooks/index.html?path=finance/qf'+pad(w)+'-models.ipynb';
   $('#mobile').value=w;
   document.querySelectorAll('nav button').forEach(b=>{b.classList.toggle('active',+b.dataset.week===w);b.setAttribute('aria-pressed',+b.dataset.week===w)});
   $('#method').textContent=defs[7];
@@ -104,8 +104,8 @@ $('#inputs').onchange=e=>{
   const el=e.target,k=el.dataset.key;
   if(el.tagName==='SELECT'){
     p[k]=+el.value;
-    if(['view','greek'].includes(k))base=null;
-    if(k==='view')setup();else{inputs();render()}
+    if(['view','greek','growth','pricing'].includes(k))base=null;
+    if(['view','growth','pricing'].includes(k))setup();else{inputs();render()}
   }else el.value=p[k];
 };
 $('#inputs').addEventListener('focusout',e=>{if(e.target.type==='number')e.target.value=p[e.target.dataset.key]});
@@ -207,7 +207,7 @@ function draw(){
   if(!bars)for(let i=names.length;i>0;i--)html+=trace(rows,i,colors[i-1],i===3&&!band?'6 5':'none',i===1?2.8:band?1.3:2);
   if(base)html+=trace(base.data.rows,1,colors[4],'6 5',2.4);
   if(mark!=null&&mark>=x0&&mark<=x1){
-    const text=bars?'VaR':w===10?'Stress':w===7?'IV':w===3?'Odds':w===9&&p.view?'Shock':'Spot';
+    const text=bars?'VaR':w===1?'Credits':w===10?'Stress':w===7?'IV':w===3?'Odds':w===9&&p.view?'Shock':'Spot';
     html+=label(Math.min(right-21,Math.max(left+24,X(mark))),12,text);
   }
   if(fill)for(const x of data.roots){

@@ -9,7 +9,10 @@ def pairs():
     for folder, prefix, count in [('life', 'ls', 34), ('finance', 'qf', 10)]:
         for week in range(1, count + 1):
             stem = f'{prefix}{week:02}'
-            yield folder, f'{stem}.ipynb', f'{stem}-expanded.ipynb'
+            latest = f'{stem}-models.ipynb' if folder == 'finance' else f'{stem}-expanded.ipynb'
+            yield folder, f'{stem}.ipynb', latest
+            if folder == 'finance':
+                yield folder, f'{stem}-expanded.ipynb', latest
 
 
 def stage(source, destination):
@@ -34,7 +37,7 @@ def verify(site):
         files = site / 'files' / folder
         if (files / old).read_bytes() != (files / current).read_bytes():
             raise ValueError(f'Outdated notebook at {folder}/{old}')
-    print('Verified all 44 original URLs and their expanded editions in JupyterLite.')
+    print('Verified all notebook aliases and current editions in JupyterLite.')
 
 
 if __name__ == '__main__':
